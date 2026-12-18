@@ -1,0 +1,388 @@
+MPI + OpenMP scaling experiment
+Job: 63023
+Node: pg7
+Date: Ср 16 дек 2026 22:06:43 MSK
+OpenMP threads per MPI rank: 4
+MPI ranks tested: 1 2 4 8
+Program arguments: --N=128,256,512 --L=1,pi --K=20
+Grid file output: disabled (no --save option)
+
+========================================
+MPI ranks: 1; OpenMP threads per rank: 4
+Total requested CPU cores: 4
+Date: Ср 16 дек 2026 22:06:43 MSK
+========================================
+MPI+OpenMP wave3d, variant 6. processes=1, OpenMP threads per process=4
+Mul1 1	Mul2 1	Mul3 1
+CSV_HEADER,N,L,P,threads,K,sum_err,avg_err,max_err_all,max_err_last,total,init,compute,pack,mpi,err,file,final
+
+[N=128, L=1, P=1 (1x1x1), threads=4, K=20, save=0]
+  h=7.874016e-03  tau=3.636852e-03
+  error: sum|e|=6.529816e+01  avg|e|=1.638768e-06  max|e|(all steps)=1.757838e-05  max|e|(last)=1.757838e-05
+  time, s (max over ranks):
+    total     0.141854
+    init      0.001264
+    compute   0.118853
+    pack      0.000000
+    mpi       0.000000
+    err       0.021364
+    file      0.000000
+    final     0.000369
+CSV,128,1,1,4,20,6.529816e+01,1.638768e-06,1.757838e-05,1.757838e-05,0.141854,0.001264,0.118853,0.000000,0.000000,0.021364,0.000000,0.000369
+
+[N=128, L=pi, P=1 (1x1x1), threads=4, K=20, save=0]
+  h=2.473695e-02  tau=1.142551e-02
+  error: sum|e|=6.529816e+01  avg|e|=1.638768e-06  max|e|(all steps)=1.757838e-05  max|e|(last)=1.757838e-05
+  time, s (max over ranks):
+    total     0.140929
+    init      0.000632
+    compute   0.118516
+    pack      0.000000
+    mpi       0.000000
+    err       0.021545
+    file      0.000000
+    final     0.000231
+CSV,128,pi,1,4,20,6.529816e+01,1.638768e-06,1.757838e-05,1.757838e-05,0.140929,0.000632,0.118516,0.000000,0.000000,0.021545,0.000000,0.000231
+
+[N=256, L=1, P=1 (1x1x1), threads=4, K=20, save=0]
+  h=3.921569e-03  tau=1.811295e-03
+  error: sum|e|=3.364148e+01  avg|e|=1.055362e-07  max|e|(all steps)=1.141793e-06  max|e|(last)=1.141793e-06
+  time, s (max over ranks):
+    total     1.169548
+    init      0.006455
+    compute   0.959673
+    pack      0.000000
+    mpi       0.000000
+    err       0.202238
+    file      0.000000
+    final     0.001177
+CSV,256,1,1,4,20,3.364148e+01,1.055362e-07,1.141793e-06,1.141793e-06,1.169548,0.006455,0.959673,0.000000,0.000000,0.202238,0.000000,0.001177
+
+[N=256, L=pi, P=1 (1x1x1), threads=4, K=20, save=0]
+  h=1.231997e-02  tau=5.690351e-03
+  error: sum|e|=3.364148e+01  avg|e|=1.055362e-07  max|e|(all steps)=1.141793e-06  max|e|(last)=1.141793e-06
+  time, s (max over ranks):
+    total     1.167907
+    init      0.006610
+    compute   0.959849
+    pack      0.000000
+    mpi       0.000000
+    err       0.200290
+    file      0.000000
+    final     0.001153
+CSV,256,pi,1,4,20,3.364148e+01,1.055362e-07,1.141793e-06,1.141793e-06,1.167907,0.006610,0.959849,0.000000,0.000000,0.200290,0.000000,0.001153
+
+[N=512, L=1, P=1 (1x1x1), threads=4, K=20, save=0]
+  h=1.956947e-03  tau=9.038752e-04
+  error: sum|e|=1.692843e+01  avg|e|=6.638244e-09  max|e|(all steps)=7.174984e-08  max|e|(last)=7.174984e-08
+  time, s (max over ranks):
+    total     9.394100
+    init      0.051003
+    compute   7.733156
+    pack      0.000000
+    mpi       0.000000
+    err       1.602733
+    file      0.000000
+    final     0.007202
+CSV,512,1,1,4,20,1.692843e+01,6.638244e-09,7.174984e-08,7.174984e-08,9.394100,0.051003,7.733156,0.000000,0.000000,1.602733,0.000000,0.007202
+
+[N=512, L=pi, P=1 (1x1x1), threads=4, K=20, save=0]
+  h=6.147931e-03  tau=2.839608e-03
+  error: sum|e|=1.692843e+01  avg|e|=6.638244e-09  max|e|(all steps)=7.174984e-08  max|e|(last)=7.174984e-08
+  time, s (max over ranks):
+    total     9.393097
+    init      0.051186
+    compute   7.731934
+    pack      0.000000
+    mpi       0.000000
+    err       1.602836
+    file      0.000000
+    final     0.007137
+CSV,512,pi,1,4,20,1.692843e+01,6.638244e-09,7.174984e-08,7.174984e-08,9.393097,0.051186,7.731934,0.000000,0.000000,1.602836,0.000000,0.007137
+
+program-level times, s: MPI_Init=0.079380  MPI_Finalize=0.009588
+
+========================================
+MPI ranks: 2; OpenMP threads per rank: 4
+Total requested CPU cores: 8
+Date: Ср 16 дек 2026 22:07:04 MSK
+========================================
+MPI+OpenMP wave3d, variant 6. processes=2, OpenMP threads per process=4
+Mul1 1	Mul2 1	Mul3 2
+CSV_HEADER,N,L,P,threads,K,sum_err,avg_err,max_err_all,max_err_last,total,init,compute,pack,mpi,err,file,final
+
+[N=128, L=1, P=2 (1x1x2), threads=4, K=20, save=0]
+  h=7.874016e-03  tau=3.636852e-03
+  error: sum|e|=6.529816e+01  avg|e|=1.638768e-06  max|e|(all steps)=1.757838e-05  max|e|(last)=1.757838e-05
+  time, s (max over ranks):
+    total     0.071708
+    init      0.000884
+    compute   0.059728
+    pack      0.000134
+    mpi       0.001619
+    err       0.009314
+    file      0.000000
+    final     0.000337
+CSV,128,1,2,4,20,6.529816e+01,1.638768e-06,1.757838e-05,1.757838e-05,0.071708,0.000884,0.059728,0.000134,0.001619,0.009314,0.000000,0.000337
+
+[N=128, L=pi, P=2 (1x1x2), threads=4, K=20, save=0]
+  h=2.473695e-02  tau=1.142551e-02
+  error: sum|e|=6.529816e+01  avg|e|=1.638768e-06  max|e|(all steps)=1.757838e-05  max|e|(last)=1.757838e-05
+  time, s (max over ranks):
+    total     0.070009
+    init      0.000520
+    compute   0.059143
+    pack      0.000121
+    mpi       0.001624
+    err       0.009086
+    file      0.000000
+    final     0.000010
+CSV,128,pi,2,4,20,6.529816e+01,1.638768e-06,1.757838e-05,1.757838e-05,0.070009,0.000520,0.059143,0.000121,0.001624,0.009086,0.000000,0.000010
+
+[N=256, L=1, P=2 (1x1x2), threads=4, K=20, save=0]
+  h=3.921569e-03  tau=1.811295e-03
+  error: sum|e|=3.364148e+01  avg|e|=1.055362e-07  max|e|(all steps)=1.141793e-06  max|e|(last)=1.141793e-06
+  time, s (max over ranks):
+    total     0.592534
+    init      0.003496
+    compute   0.480857
+    pack      0.000527
+    mpi       0.007224
+    err       0.103255
+    file      0.000000
+    final     0.001016
+CSV,256,1,2,4,20,3.364148e+01,1.055362e-07,1.141793e-06,1.141793e-06,0.592534,0.003496,0.480857,0.000527,0.007224,0.103255,0.000000,0.001016
+
+[N=256, L=pi, P=2 (1x1x2), threads=4, K=20, save=0]
+  h=1.231997e-02  tau=5.690351e-03
+  error: sum|e|=3.364148e+01  avg|e|=1.055362e-07  max|e|(all steps)=1.141793e-06  max|e|(last)=1.141793e-06
+  time, s (max over ranks):
+    total     0.591051
+    init      0.003303
+    compute   0.481217
+    pack      0.000522
+    mpi       0.007343
+    err       0.101825
+    file      0.000000
+    final     0.000963
+CSV,256,pi,2,4,20,3.364148e+01,1.055362e-07,1.141793e-06,1.141793e-06,0.591051,0.003303,0.481217,0.000522,0.007343,0.101825,0.000000,0.000963
+
+[N=512, L=1, P=2 (1x1x2), threads=4, K=20, save=0]
+  h=1.956947e-03  tau=9.038752e-04
+  error: sum|e|=1.692843e+01  avg|e|=6.638244e-09  max|e|(all steps)=7.174984e-08  max|e|(last)=7.174984e-08
+  time, s (max over ranks):
+    total     4.716864
+    init      0.025843
+    compute   3.866289
+    pack      0.002065
+    mpi       0.017482
+    err       0.810137
+    file      0.000000
+    final     0.005110
+CSV,512,1,2,4,20,1.692843e+01,6.638244e-09,7.174984e-08,7.174984e-08,4.716864,0.025843,3.866289,0.002065,0.017482,0.810137,0.000000,0.005110
+
+[N=512, L=pi, P=2 (1x1x2), threads=4, K=20, save=0]
+  h=6.147931e-03  tau=2.839608e-03
+  error: sum|e|=1.692843e+01  avg|e|=6.638244e-09  max|e|(all steps)=7.174984e-08  max|e|(last)=7.174984e-08
+  time, s (max over ranks):
+    total     4.722315
+    init      0.026002
+    compute   3.870658
+    pack      0.002149
+    mpi       0.019610
+    err       0.812712
+    file      0.000000
+    final     0.005164
+CSV,512,pi,2,4,20,1.692843e+01,6.638244e-09,7.174984e-08,7.174984e-08,4.722315,0.026002,3.870658,0.002149,0.019610,0.812712,0.000000,0.005164
+
+program-level times, s: MPI_Init=0.107562  MPI_Finalize=0.009799
+
+========================================
+MPI ranks: 4; OpenMP threads per rank: 4
+Total requested CPU cores: 16
+Date: Ср 16 дек 2026 22:07:15 MSK
+========================================
+MPI+OpenMP wave3d, variant 6. processes=4, OpenMP threads per process=4
+Mul1 2	Mul2 1	Mul3 2
+CSV_HEADER,N,L,P,threads,K,sum_err,avg_err,max_err_all,max_err_last,total,init,compute,pack,mpi,err,file,final
+
+[N=128, L=1, P=4 (2x1x2), threads=4, K=20, save=0]
+  h=7.874016e-03  tau=3.636852e-03
+  error: sum|e|=6.529816e+01  avg|e|=1.638768e-06  max|e|(all steps)=1.757838e-05  max|e|(last)=1.757838e-05
+  time, s (max over ranks):
+    total     0.040498
+    init      0.000882
+    compute   0.032284
+    pack      0.000275
+    mpi       0.002101
+    err       0.005254
+    file      0.000000
+    final     0.000320
+CSV,128,1,4,4,20,6.529816e+01,1.638768e-06,1.757838e-05,1.757838e-05,0.040498,0.000882,0.032284,0.000275,0.002101,0.005254,0.000000,0.000320
+
+[N=128, L=pi, P=4 (2x1x2), threads=4, K=20, save=0]
+  h=2.473695e-02  tau=1.142551e-02
+  error: sum|e|=6.529816e+01  avg|e|=1.638768e-06  max|e|(all steps)=1.757838e-05  max|e|(last)=1.757838e-05
+  time, s (max over ranks):
+    total     0.036819
+    init      0.000409
+    compute   0.030215
+    pack      0.000265
+    mpi       0.001945
+    err       0.004850
+    file      0.000000
+    final     0.000011
+CSV,128,pi,4,4,20,6.529816e+01,1.638768e-06,1.757838e-05,1.757838e-05,0.036819,0.000409,0.030215,0.000265,0.001945,0.004850,0.000000,0.000011
+
+[N=256, L=1, P=4 (2x1x2), threads=4, K=20, save=0]
+  h=3.921569e-03  tau=1.811295e-03
+  error: sum|e|=3.364148e+01  avg|e|=1.055362e-07  max|e|(all steps)=1.141793e-06  max|e|(last)=1.141793e-06
+  time, s (max over ranks):
+    total     0.312044
+    init      0.002309
+    compute   0.241526
+    pack      0.001737
+    mpi       0.004373
+    err       0.063432
+    file      0.000000
+    final     0.000625
+CSV,256,1,4,4,20,3.364148e+01,1.055362e-07,1.141793e-06,1.141793e-06,0.312044,0.002309,0.241526,0.001737,0.004373,0.063432,0.000000,0.000625
+
+[N=256, L=pi, P=4 (2x1x2), threads=4, K=20, save=0]
+  h=1.231997e-02  tau=5.690351e-03
+  error: sum|e|=3.364148e+01  avg|e|=1.055362e-07  max|e|(all steps)=1.141793e-06  max|e|(last)=1.141793e-06
+  time, s (max over ranks):
+    total     0.312180
+    init      0.002106
+    compute   0.240649
+    pack      0.001763
+    mpi       0.007150
+    err       0.064013
+    file      0.000000
+    final     0.000588
+CSV,256,pi,4,4,20,3.364148e+01,1.055362e-07,1.141793e-06,1.141793e-06,0.312180,0.002106,0.240649,0.001763,0.007150,0.064013,0.000000,0.000588
+
+[N=512, L=1, P=4 (2x1x2), threads=4, K=20, save=0]
+  h=1.956947e-03  tau=9.038752e-04
+  error: sum|e|=1.692843e+01  avg|e|=6.638244e-09  max|e|(all steps)=7.174984e-08  max|e|(last)=7.174984e-08
+  time, s (max over ranks):
+    total     2.481107
+    init      0.016359
+    compute   1.934859
+    pack      0.007091
+    mpi       0.016875
+    err       0.512613
+    file      0.000000
+    final     0.002551
+CSV,512,1,4,4,20,1.692843e+01,6.638244e-09,7.174984e-08,7.174984e-08,2.481107,0.016359,1.934859,0.007091,0.016875,0.512613,0.000000,0.002551
+
+[N=512, L=pi, P=4 (2x1x2), threads=4, K=20, save=0]
+  h=6.147931e-03  tau=2.839608e-03
+  error: sum|e|=1.692843e+01  avg|e|=6.638244e-09  max|e|(all steps)=7.174984e-08  max|e|(last)=7.174984e-08
+  time, s (max over ranks):
+    total     2.482553
+    init      0.016558
+    compute   1.935320
+    pack      0.007064
+    mpi       0.015652
+    err       0.511346
+    file      0.000000
+    final     0.002951
+CSV,512,pi,4,4,20,1.692843e+01,6.638244e-09,7.174984e-08,7.174984e-08,2.482553,0.016558,1.935320,0.007064,0.015652,0.511346,0.000000,0.002951
+
+program-level times, s: MPI_Init=0.123945  MPI_Finalize=0.010302
+
+========================================
+MPI ranks: 8; OpenMP threads per rank: 4
+Total requested CPU cores: 32
+Date: Ср 16 дек 2026 22:07:21 MSK
+========================================
+MPI+OpenMP wave3d, variant 6. processes=8, OpenMP threads per process=4
+Mul1 2	Mul2 2	Mul3 2
+CSV_HEADER,N,L,P,threads,K,sum_err,avg_err,max_err_all,max_err_last,total,init,compute,pack,mpi,err,file,final
+
+[N=128, L=1, P=8 (2x2x2), threads=4, K=20, save=0]
+  h=7.874016e-03  tau=3.636852e-03
+  error: sum|e|=6.529816e+01  avg|e|=1.638768e-06  max|e|(all steps)=1.757838e-05  max|e|(last)=1.757838e-05
+  time, s (max over ranks):
+    total     0.018751
+    init      0.000839
+    compute   0.013698
+    pack      0.000240
+    mpi       0.003870
+    err       0.002797
+    file      0.000000
+    final     0.000373
+CSV,128,1,8,4,20,6.529816e+01,1.638768e-06,1.757838e-05,1.757838e-05,0.018751,0.000839,0.013698,0.000240,0.003870,0.002797,0.000000,0.000373
+
+[N=128, L=pi, P=8 (2x2x2), threads=4, K=20, save=0]
+  h=2.473695e-02  tau=1.142551e-02
+  error: sum|e|=6.529816e+01  avg|e|=1.638768e-06  max|e|(all steps)=1.757838e-05  max|e|(last)=1.757838e-05
+  time, s (max over ranks):
+    total     0.021884
+    init      0.000754
+    compute   0.017536
+    pack      0.000258
+    mpi       0.008078
+    err       0.002739
+    file      0.000000
+    final     0.000025
+CSV,128,pi,8,4,20,6.529816e+01,1.638768e-06,1.757838e-05,1.757838e-05,0.021884,0.000754,0.017536,0.000258,0.008078,0.002739,0.000000,0.000025
+
+[N=256, L=1, P=8 (2x2x2), threads=4, K=20, save=0]
+  h=3.921569e-03  tau=1.811295e-03
+  error: sum|e|=3.364148e+01  avg|e|=1.055362e-07  max|e|(all steps)=1.141793e-06  max|e|(last)=1.141793e-06
+  time, s (max over ranks):
+    total     0.180178
+    init      0.001660
+    compute   0.127551
+    pack      0.001320
+    mpi       0.007941
+    err       0.045738
+    file      0.000000
+    final     0.000493
+CSV,256,1,8,4,20,3.364148e+01,1.055362e-07,1.141793e-06,1.141793e-06,0.180178,0.001660,0.127551,0.001320,0.007941,0.045738,0.000000,0.000493
+
+[N=256, L=pi, P=8 (2x2x2), threads=4, K=20, save=0]
+  h=1.231997e-02  tau=5.690351e-03
+  error: sum|e|=3.364148e+01  avg|e|=1.055362e-07  max|e|(all steps)=1.141793e-06  max|e|(last)=1.141793e-06
+  time, s (max over ranks):
+    total     0.175899
+    init      0.001734
+    compute   0.125942
+    pack      0.001338
+    mpi       0.004985
+    err       0.043787
+    file      0.000000
+    final     0.000323
+CSV,256,pi,8,4,20,3.364148e+01,1.055362e-07,1.141793e-06,1.141793e-06,0.175899,0.001734,0.125942,0.001338,0.004985,0.043787,0.000000,0.000323
+
+[N=512, L=1, P=8 (2x2x2), threads=4, K=20, save=0]
+  h=1.956947e-03  tau=9.038752e-04
+  error: sum|e|=1.692843e+01  avg|e|=6.638244e-09  max|e|(all steps)=7.174984e-08  max|e|(last)=7.174984e-08
+  time, s (max over ranks):
+    total     1.433664
+    init      0.011036
+    compute   1.012121
+    pack      0.005012
+    mpi       0.021974
+    err       0.393226
+    file      0.000000
+    final     0.001749
+CSV,512,1,8,4,20,1.692843e+01,6.638244e-09,7.174984e-08,7.174984e-08,1.433664,0.011036,1.012121,0.005012,0.021974,0.393226,0.000000,0.001749
+
+[N=512, L=pi, P=8 (2x2x2), threads=4, K=20, save=0]
+  h=6.147931e-03  tau=2.839608e-03
+  error: sum|e|=1.692843e+01  avg|e|=6.638244e-09  max|e|(all steps)=7.174984e-08  max|e|(last)=7.174984e-08
+  time, s (max over ranks):
+    total     1.450019
+    init      0.011013
+    compute   1.023824
+    pack      0.005008
+    mpi       0.029534
+    err       0.392648
+    file      0.000000
+    final     0.002068
+CSV,512,pi,8,4,20,1.692843e+01,6.638244e-09,7.174984e-08,7.174984e-08,1.450019,0.011013,1.023824,0.005008,0.029534,0.392648,0.000000,0.002068
+
+program-level times, s: MPI_Init=0.163829  MPI_Finalize=0.009996

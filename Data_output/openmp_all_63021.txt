@@ -1,0 +1,372 @@
+
+========================================
+OpenMP run: OMP_NUM_THREADS=1
+Job: 63021
+Node: pg4
+Date: Ср 16 дек 2026 22:07:35 MSK
+========================================
+OpenMP threads: 1
+N:128	L:1
+mean eps: 1.55683e-06
+max  eps: 1.75784e-05
+min  eps: 0
+omp elapsed_compute_analyt: 0.0519805
+omp elapsed_init_cond (full analyt to output): 0.00410244
+omp elapsed_bond_cond (init+bond honestly): 0.0407811
+omp elapsed_diff_scheme: 0.271868
+omp elapsed_eps: 0.0610322
+N:128	L:3.14159
+mean eps: 1.55683e-06
+max  eps: 1.75784e-05
+min  eps: 0
+omp elapsed_compute_analyt: 0.0508099
+omp elapsed_init_cond (full analyt to output): 0.00412655
+omp elapsed_bond_cond (init+bond honestly): 0.0408595
+omp elapsed_diff_scheme: 0.270256
+omp elapsed_eps: 0.0609813
+N:256	L:1
+mean eps: 1.00259e-07
+max  eps: 1.14179e-06
+min  eps: 0
+omp elapsed_compute_analyt: 0.407554
+omp elapsed_init_cond (full analyt to output): 0.0296393
+omp elapsed_bond_cond (init+bond honestly): 0.304154
+omp elapsed_diff_scheme: 2.23591
+omp elapsed_eps: 0.487113
+N:256	L:3.14159
+mean eps: 1.00259e-07
+max  eps: 1.14179e-06
+min  eps: 0
+omp elapsed_compute_analyt: 0.407753
+omp elapsed_init_cond (full analyt to output): 0.0295516
+omp elapsed_bond_cond (init+bond honestly): 0.304002
+omp elapsed_diff_scheme: 2.23487
+omp elapsed_eps: 0.487398
+N:512	L:1
+mean eps: 6.30633e-09
+max  eps: 7.17498e-08
+min  eps: 0
+omp elapsed_compute_analyt: 3.30329
+omp elapsed_init_cond (full analyt to output): 0.232085
+omp elapsed_bond_cond (init+bond honestly): 3.04288
+omp elapsed_diff_scheme: 16.1447
+omp elapsed_eps: 3.94477
+N:512	L:3.14159
+mean eps: 6.30633e-09
+max  eps: 7.17498e-08
+min  eps: 0
+omp elapsed_compute_analyt: 3.30313
+omp elapsed_init_cond (full analyt to output): 0.231799
+omp elapsed_bond_cond (init+bond honestly): 3.03805
+omp elapsed_diff_scheme: 16.4905
+omp elapsed_eps: 3.94089
+
+========================================
+OpenMP run: OMP_NUM_THREADS=2
+Job: 63021
+Node: pg4
+Date: Ср 16 дек 2026 22:08:37 MSK
+========================================
+OpenMP threads: 2
+N:128	L:1
+mean eps: 1.55683e-06
+max  eps: 1.75784e-05
+min  eps: 0
+omp elapsed_compute_analyt: 0.0283925
+omp elapsed_init_cond (full analyt to output): 0.00414431
+omp elapsed_bond_cond (init+bond honestly): 0.0228687
+omp elapsed_diff_scheme: 0.135963
+omp elapsed_eps: 0.0308988
+N:128	L:3.14159
+mean eps: 1.55683e-06
+max  eps: 1.75784e-05
+min  eps: 0
+omp elapsed_compute_analyt: 0.0275236
+omp elapsed_init_cond (full analyt to output): 0.00410446
+omp elapsed_bond_cond (init+bond honestly): 0.0227744
+omp elapsed_diff_scheme: 0.136691
+omp elapsed_eps: 0.0307648
+N:256	L:1
+mean eps: 1.00259e-07
+max  eps: 1.14179e-06
+min  eps: 0
+omp elapsed_compute_analyt: 0.217411
+omp elapsed_init_cond (full analyt to output): 0.0291661
+omp elapsed_bond_cond (init+bond honestly): 0.168046
+omp elapsed_diff_scheme: 1.11888
+omp elapsed_eps: 0.245208
+N:256	L:3.14159
+mean eps: 1.00259e-07
+max  eps: 1.14179e-06
+min  eps: 0
+omp elapsed_compute_analyt: 0.220142
+omp elapsed_init_cond (full analyt to output): 0.029257
+omp elapsed_bond_cond (init+bond honestly): 0.168432
+omp elapsed_diff_scheme: 1.11793
+omp elapsed_eps: 0.244968
+N:512	L:1
+mean eps: 6.30633e-09
+max  eps: 7.17498e-08
+min  eps: 0
+omp elapsed_compute_analyt: 1.74741
+omp elapsed_init_cond (full analyt to output): 0.231277
+omp elapsed_bond_cond (init+bond honestly): 1.80706
+omp elapsed_diff_scheme: 7.86222
+omp elapsed_eps: 2.00427
+N:512	L:3.14159
+mean eps: 6.30633e-09
+max  eps: 7.17498e-08
+min  eps: 0
+omp elapsed_compute_analyt: 1.75302
+omp elapsed_init_cond (full analyt to output): 0.231279
+omp elapsed_bond_cond (init+bond honestly): 1.79633
+omp elapsed_diff_scheme: 7.90993
+omp elapsed_eps: 1.99757
+
+========================================
+OpenMP run: OMP_NUM_THREADS=4
+Job: 63021
+Node: pg4
+Date: Ср 16 дек 2026 22:09:09 MSK
+========================================
+OpenMP threads: 4
+N:128	L:1
+mean eps: 1.55683e-06
+max  eps: 1.75784e-05
+min  eps: 0
+omp elapsed_compute_analyt: 0.0169087
+omp elapsed_init_cond (full analyt to output): 0.00381943
+omp elapsed_bond_cond (init+bond honestly): 0.013306
+omp elapsed_diff_scheme: 0.0690593
+omp elapsed_eps: 0.0168831
+N:128	L:3.14159
+mean eps: 1.55683e-06
+max  eps: 1.75784e-05
+min  eps: 0
+omp elapsed_compute_analyt: 0.0162875
+omp elapsed_init_cond (full analyt to output): 0.00370684
+omp elapsed_bond_cond (init+bond honestly): 0.0132414
+omp elapsed_diff_scheme: 0.0690628
+omp elapsed_eps: 0.0166621
+N:256	L:1
+mean eps: 1.00259e-07
+max  eps: 1.14179e-06
+min  eps: 0
+omp elapsed_compute_analyt: 0.126804
+omp elapsed_init_cond (full analyt to output): 0.0291389
+omp elapsed_bond_cond (init+bond honestly): 0.0985442
+omp elapsed_diff_scheme: 0.564271
+omp elapsed_eps: 0.134175
+N:256	L:3.14159
+mean eps: 1.00259e-07
+max  eps: 1.14179e-06
+min  eps: 0
+omp elapsed_compute_analyt: 0.126551
+omp elapsed_init_cond (full analyt to output): 0.0292068
+omp elapsed_bond_cond (init+bond honestly): 0.0979771
+omp elapsed_diff_scheme: 0.563889
+omp elapsed_eps: 0.134439
+N:512	L:1
+mean eps: 6.30633e-09
+max  eps: 7.17498e-08
+min  eps: 0
+omp elapsed_compute_analyt: 1.02064
+omp elapsed_init_cond (full analyt to output): 0.231495
+omp elapsed_bond_cond (init+bond honestly): 1.01741
+omp elapsed_diff_scheme: 3.64222
+omp elapsed_eps: 1.08541
+N:512	L:3.14159
+mean eps: 6.30633e-09
+max  eps: 7.17498e-08
+min  eps: 0
+omp elapsed_compute_analyt: 1.02258
+omp elapsed_init_cond (full analyt to output): 0.231461
+omp elapsed_bond_cond (init+bond honestly): 1.01724
+omp elapsed_diff_scheme: 3.64188
+omp elapsed_eps: 1.08715
+
+========================================
+OpenMP run: OMP_NUM_THREADS=8
+Job: 63021
+Node: pg4
+Date: Ср 16 дек 2026 22:09:25 MSK
+========================================
+OpenMP threads: 8
+N:128	L:1
+mean eps: 1.55683e-06
+max  eps: 1.75784e-05
+min  eps: 0
+omp elapsed_compute_analyt: 0.0116768
+omp elapsed_init_cond (full analyt to output): 0.00375354
+omp elapsed_bond_cond (init+bond honestly): 0.00928392
+omp elapsed_diff_scheme: 0.0347908
+omp elapsed_eps: 0.0103149
+N:128	L:3.14159
+mean eps: 1.55683e-06
+max  eps: 1.75784e-05
+min  eps: 0
+omp elapsed_compute_analyt: 0.0115148
+omp elapsed_init_cond (full analyt to output): 0.00373032
+omp elapsed_bond_cond (init+bond honestly): 0.00925911
+omp elapsed_diff_scheme: 0.0347225
+omp elapsed_eps: 0.0101386
+N:256	L:1
+mean eps: 1.00259e-07
+max  eps: 1.14179e-06
+min  eps: 0
+omp elapsed_compute_analyt: 0.0904142
+omp elapsed_init_cond (full analyt to output): 0.0291606
+omp elapsed_bond_cond (init+bond honestly): 0.0688014
+omp elapsed_diff_scheme: 0.283354
+omp elapsed_eps: 0.081039
+N:256	L:3.14159
+mean eps: 1.00259e-07
+max  eps: 1.14179e-06
+min  eps: 0
+omp elapsed_compute_analyt: 0.0899108
+omp elapsed_init_cond (full analyt to output): 0.0291074
+omp elapsed_bond_cond (init+bond honestly): 0.0688958
+omp elapsed_diff_scheme: 0.283436
+omp elapsed_eps: 0.0807864
+N:512	L:1
+mean eps: 6.30633e-09
+max  eps: 7.17498e-08
+min  eps: 0
+omp elapsed_compute_analyt: 0.725536
+omp elapsed_init_cond (full analyt to output): 0.231375
+omp elapsed_bond_cond (init+bond honestly): 0.784972
+omp elapsed_diff_scheme: 1.92535
+omp elapsed_eps: 0.644458
+N:512	L:3.14159
+mean eps: 6.30633e-09
+max  eps: 7.17498e-08
+min  eps: 0
+omp elapsed_compute_analyt: 0.726289
+omp elapsed_init_cond (full analyt to output): 0.231439
+omp elapsed_bond_cond (init+bond honestly): 0.783417
+omp elapsed_diff_scheme: 1.91215
+omp elapsed_eps: 0.642854
+
+========================================
+OpenMP run: OMP_NUM_THREADS=16
+Job: 63021
+Node: pg4
+Date: Ср 16 дек 2026 22:09:36 MSK
+========================================
+OpenMP threads: 16
+N:128	L:1
+mean eps: 1.55683e-06
+max  eps: 1.75784e-05
+min  eps: 0
+omp elapsed_compute_analyt: 0.00877699
+omp elapsed_init_cond (full analyt to output): 0.00380431
+omp elapsed_bond_cond (init+bond honestly): 0.00689495
+omp elapsed_diff_scheme: 0.019143
+omp elapsed_eps: 0.00747302
+N:128	L:3.14159
+mean eps: 1.55683e-06
+max  eps: 1.75784e-05
+min  eps: 0
+omp elapsed_compute_analyt: 0.00875766
+omp elapsed_init_cond (full analyt to output): 0.00377887
+omp elapsed_bond_cond (init+bond honestly): 0.00696142
+omp elapsed_diff_scheme: 0.0190938
+omp elapsed_eps: 0.0076979
+N:256	L:1
+mean eps: 1.00259e-07
+max  eps: 1.14179e-06
+min  eps: 0
+omp elapsed_compute_analyt: 0.0671988
+omp elapsed_init_cond (full analyt to output): 0.0292922
+omp elapsed_bond_cond (init+bond honestly): 0.0506403
+omp elapsed_diff_scheme: 0.158014
+omp elapsed_eps: 0.0607908
+N:256	L:3.14159
+mean eps: 1.00259e-07
+max  eps: 1.14179e-06
+min  eps: 0
+omp elapsed_compute_analyt: 0.0672955
+omp elapsed_init_cond (full analyt to output): 0.0292781
+omp elapsed_bond_cond (init+bond honestly): 0.0509029
+omp elapsed_diff_scheme: 0.157129
+omp elapsed_eps: 0.0607078
+N:512	L:1
+mean eps: 6.30633e-09
+max  eps: 7.17498e-08
+min  eps: 0
+omp elapsed_compute_analyt: 0.537465
+omp elapsed_init_cond (full analyt to output): 0.231523
+omp elapsed_bond_cond (init+bond honestly): 0.639368
+omp elapsed_diff_scheme: 1.13011
+omp elapsed_eps: 0.476396
+N:512	L:3.14159
+mean eps: 6.30633e-09
+max  eps: 7.17498e-08
+min  eps: 0
+omp elapsed_compute_analyt: 0.537641
+omp elapsed_init_cond (full analyt to output): 0.231753
+omp elapsed_bond_cond (init+bond honestly): 0.639367
+omp elapsed_diff_scheme: 1.12764
+omp elapsed_eps: 0.475613
+
+========================================
+OpenMP run: OMP_NUM_THREADS=32
+Job: 63021
+Node: pg4
+Date: Ср 16 дек 2026 22:09:43 MSK
+========================================
+OpenMP threads: 32
+N:128	L:1
+mean eps: 1.55683e-06
+max  eps: 1.75784e-05
+min  eps: 0
+omp elapsed_compute_analyt: 0.00659275
+omp elapsed_init_cond (full analyt to output): 0.0037949
+omp elapsed_bond_cond (init+bond honestly): 0.00511195
+omp elapsed_diff_scheme: 0.0115121
+omp elapsed_eps: 0.007821
+N:128	L:3.14159
+mean eps: 1.55683e-06
+max  eps: 1.75784e-05
+min  eps: 0
+omp elapsed_compute_analyt: 0.00668397
+omp elapsed_init_cond (full analyt to output): 0.00410374
+omp elapsed_bond_cond (init+bond honestly): 0.0052986
+omp elapsed_diff_scheme: 0.0115562
+omp elapsed_eps: 0.0076877
+N:256	L:1
+mean eps: 1.00259e-07
+max  eps: 1.14179e-06
+min  eps: 0
+omp elapsed_compute_analyt: 0.0478813
+omp elapsed_init_cond (full analyt to output): 0.0294394
+omp elapsed_bond_cond (init+bond honestly): 0.0355221
+omp elapsed_diff_scheme: 0.0985755
+omp elapsed_eps: 0.0647377
+N:256	L:3.14159
+mean eps: 1.00259e-07
+max  eps: 1.14179e-06
+min  eps: 0
+omp elapsed_compute_analyt: 0.0467644
+omp elapsed_init_cond (full analyt to output): 0.0317377
+omp elapsed_bond_cond (init+bond honestly): 0.0369105
+omp elapsed_diff_scheme: 0.09894
+omp elapsed_eps: 0.0647963
+N:512	L:1
+mean eps: 6.30633e-09
+max  eps: 7.17498e-08
+min  eps: 0
+omp elapsed_compute_analyt: 0.377013
+omp elapsed_init_cond (full analyt to output): 0.231664
+omp elapsed_bond_cond (init+bond honestly): 0.359361
+omp elapsed_diff_scheme: 0.771819
+omp elapsed_eps: 0.499087
+N:512	L:3.14159
+mean eps: 6.30633e-09
+max  eps: 7.17498e-08
+min  eps: 0
+omp elapsed_compute_analyt: 0.373444
+omp elapsed_init_cond (full analyt to output): 0.251288
+omp elapsed_bond_cond (init+bond honestly): 0.368695
+omp elapsed_diff_scheme: 0.778395
+omp elapsed_eps: 0.49812

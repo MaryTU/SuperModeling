@@ -1,0 +1,67 @@
+Sequential run
+Job: 63021
+Node: pg4
+Date: Ср 16 дек 2026 22:06:33 MSK
+Command: ./consist
+----------------------------------------
+OpenMP threads: 1
+N:128	L:1
+mean eps: 1.55683e-06
+max  eps: 1.75784e-05
+min  eps: 0
+elapsed_new_arr: 0.0538519
+elapsed_init_cond (full analyt to output): 0.00365046
+elapsed_bond_cond (init+bond honestly): 0.0412247
+elapsed_diff_scheme: 0.269545
+elapsed_dump: 2.9e-08
+elapsed_dump_eps: 0.0609341
+N:128	L:3.14159
+mean eps: 1.55683e-06
+max  eps: 1.75784e-05
+min  eps: 0
+elapsed_new_arr: 0.0522191
+elapsed_init_cond (full analyt to output): 0.00360043
+elapsed_bond_cond (init+bond honestly): 0.0412526
+elapsed_diff_scheme: 0.27113
+elapsed_dump: 4.4e-08
+elapsed_dump_eps: 0.0610206
+N:256	L:1
+mean eps: 1.00259e-07
+max  eps: 1.14179e-06
+min  eps: 0
+elapsed_new_arr: 0.422516
+elapsed_init_cond (full analyt to output): 0.0283471
+elapsed_bond_cond (init+bond honestly): 0.304724
+elapsed_diff_scheme: 2.23329
+elapsed_dump: 1.6e-08
+elapsed_dump_eps: 0.487114
+N:256	L:3.14159
+mean eps: 1.00259e-07
+max  eps: 1.14179e-06
+min  eps: 0
+elapsed_new_arr: 0.422629
+elapsed_init_cond (full analyt to output): 0.0283331
+elapsed_bond_cond (init+bond honestly): 0.304629
+elapsed_diff_scheme: 2.23321
+elapsed_dump: 2.1e-08
+elapsed_dump_eps: 0.487093
+N:512	L:1
+mean eps: 6.30633e-09
+max  eps: 7.17498e-08
+min  eps: 0
+elapsed_new_arr: 3.33868
+elapsed_init_cond (full analyt to output): 0.226535
+elapsed_bond_cond (init+bond honestly): 3.06301
+elapsed_diff_scheme: 16.2475
+elapsed_dump: 4.4e-08
+elapsed_dump_eps: 3.95497
+N:512	L:3.14159
+mean eps: 6.30633e-09
+max  eps: 7.17498e-08
+min  eps: 0
+elapsed_new_arr: 3.32579
+elapsed_init_cond (full analyt to output): 0.225887
+elapsed_bond_cond (init+bond honestly): 3.07101
+elapsed_diff_scheme: 16.7539
+elapsed_dump: 2e-08
+elapsed_dump_eps: 3.96602

@@ -1,0 +1,510 @@
+Pure MPI scaling experiment
+Job: 63022
+Node: pg[5-6]
+Date: Ср 16 дек 2026 22:06:38 MSK
+MPI ranks tested: 1 2 4 8 16 32
+=== n=1, run  ===
+srun: warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+Mul1 1	Mul2 1	Mul3 1
+[128], L=1
+Total residue = 65.2982	avg reside=1.63877e-06
+Total minimum = 0	Total maximum = 1.75784e-05
+0 rank, [128], L=1  all_time=0.525005  comput_time=0.446047  eps_time=0.0785425  file_time=0
+[128], L=3.14159
+Total residue = 65.2982	avg reside=1.63877e-06
+Total minimum = 0	Total maximum = 1.75784e-05
+0 rank, [128], L=3.14159  all_time=0.52276  comput_time=0.44424  eps_time=0.0782654  file_time=0
+[256], L=1
+Total residue = 33.6415	avg reside=1.05536e-07
+Total minimum = 0	Total maximum = 1.14179e-06
+0 rank, [256], L=1  all_time=4.47831  comput_time=3.79989  eps_time=0.677236  file_time=0
+[256], L=3.14159
+Total residue = 33.6415	avg reside=1.05536e-07
+Total minimum = 0	Total maximum = 1.14179e-06
+0 rank, [256], L=3.14159  all_time=4.47817  comput_time=3.79953  eps_time=0.677423  file_time=0
+[512], L=1
+Total residue = 16.9284	avg reside=6.63824e-09
+Total minimum = 0	Total maximum = 7.17498e-08
+0 rank, [512], L=1  all_time=36.2889  comput_time=30.8347  eps_time=5.44729  file_time=0
+[512], L=3.14159
+Total residue = 16.9284	avg reside=6.63824e-09
+Total minimum = 0	Total maximum = 7.17498e-08
+0 rank, [512], L=3.14159  all_time=36.281  comput_time=30.8323  eps_time=5.44179  file_time=0
+
+=== n=2, run  ===
+Mul1 1	Mul2 1	Mul3 2
+[128], L=1
+Total residue = 65.2982	avg reside=1.63877e-06
+Total minimum = 0	Total maximum = 1.75784e-05
+0 rank, [128], L=1  all_time=0.245724  comput_time=0.211826  eps_time=0.0334338  file_time=0
+1 rank, [128], L=1  all_time=0.245681  comput_time=0.209769  eps_time=0.0356148  file_time=0
+[128], L=3.14159
+Total residue = 65.2982	avg reside=1.63877e-06
+Total minimum = 0	Total maximum = 1.75784e-05
+0 rank, [128], L=3.14159  all_time=0.245264  comput_time=0.212859  eps_time=0.0322655  file_time=0
+1 rank, [128], L=3.14159  all_time=0.245254  comput_time=0.210632  eps_time=0.0346131  file_time=0
+[256], L=1
+Total residue = 33.6415	avg reside=1.05536e-07
+Total minimum = 0	Total maximum = 1.14179e-06
+0 rank, [256], L=1  all_time=2.2326  comput_time=1.89977  eps_time=0.331766  file_time=0
+1 rank, [256], L=1  all_time=2.2326  comput_time=1.89268  eps_time=0.339188  file_time=0
+[256], L=3.14159
+Total residue = 33.6415	avg reside=1.05536e-07
+Total minimum = 0	Total maximum = 1.14179e-06
+0 rank, [256], L=3.14159  all_time=2.23057  comput_time=1.89787  eps_time=0.331601  file_time=0
+1 rank, [256], L=3.14159  all_time=2.23057  comput_time=1.88985  eps_time=0.339987  file_time=0
+[512], L=1
+Total residue = 16.9284	avg reside=6.63824e-09
+Total minimum = 0	Total maximum = 7.17498e-08
+0 rank, [512], L=1  all_time=18.1604  comput_time=15.4747  eps_time=2.67917  file_time=0
+1 rank, [512], L=1  all_time=18.1606  comput_time=15.4221  eps_time=2.73469  file_time=0
+[512], L=3.14159
+Total residue = 16.9284	avg reside=6.63824e-09
+Total minimum = 0	Total maximum = 7.17498e-08
+0 rank, [512], L=3.14159  all_time=18.167  comput_time=15.48  eps_time=2.68081  file_time=0
+1 rank, [512], L=3.14159  all_time=18.1669  comput_time=15.432  eps_time=2.73114  file_time=0
+
+=== n=4, run  ===
+Mul1 2	Mul2 1	Mul3 2
+[128], L=1
+Total residue = 65.2982	avg reside=1.63877e-06
+Total minimum = 0	Total maximum = 1.75784e-05
+0 rank, [128], L=1  all_time=0.114337  comput_time=0.0976054  eps_time=0.0164689  file_time=0
+2 rank, [128], L=1  all_time=0.11436  comput_time=0.0977184  eps_time=0.0163804  file_time=0
+1 rank, [128], L=1  all_time=0.114314  comput_time=0.0975828  eps_time=0.0164696  file_time=0
+3 rank, [128], L=1  all_time=0.11431  comput_time=0.0977467  eps_time=0.0163107  file_time=0
+[128], L=3.14159
+Total residue = 65.2982	avg reside=1.63877e-06
+Total minimum = 0	Total maximum = 1.75784e-05
+0 rank, [128], L=3.14159  all_time=0.134114  comput_time=0.118426  eps_time=0.0156599  file_time=0
+2 rank, [128], L=3.14159  all_time=0.134067  comput_time=0.118178  eps_time=0.0158778  file_time=0
+1 rank, [128], L=3.14159  all_time=0.134063  comput_time=0.118198  eps_time=0.0158597  file_time=0
+3 rank, [128], L=3.14159  all_time=0.134071  comput_time=0.118452  eps_time=0.0156128  file_time=0
+[256], L=1
+Total residue = 33.6415	avg reside=1.05536e-07
+Total minimum = 0	Total maximum = 1.14179e-06
+1 rank, [256], L=1  all_time=1.11983  comput_time=0.951532  eps_time=0.167802  file_time=0
+3 rank, [256], L=1  all_time=1.11967  comput_time=0.953239  eps_time=0.165933  file_time=0
+0 rank, [256], L=1  all_time=1.1199  comput_time=0.950631  eps_time=0.168618  file_time=0
+2 rank, [256], L=1  all_time=1.11976  comput_time=0.950777  eps_time=0.168485  file_time=0
+[256], L=3.14159
+Total residue = 33.6415	avg reside=1.05536e-07
+Total minimum = 0	Total maximum = 1.14179e-06
+0 rank, [256], L=3.14159  all_time=1.11671  comput_time=0.947333  eps_time=0.168838  file_time=0
+2 rank, [256], L=3.14159  all_time=1.1167  comput_time=0.949212  eps_time=0.166976  file_time=0
+1 rank, [256], L=3.14159  all_time=1.11675  comput_time=0.94792  eps_time=0.168302  file_time=0
+3 rank, [256], L=3.14159  all_time=1.11679  comput_time=0.949615  eps_time=0.166657  file_time=0
+[512], L=1
+Total residue = 16.9284	avg reside=6.63824e-09
+Total minimum = 0	Total maximum = 7.17498e-08
+3 rank, [512], L=1  all_time=9.10433  comput_time=7.7539  eps_time=1.34812  file_time=0
+1 rank, [512], L=1  all_time=9.10441  comput_time=7.74975  eps_time=1.35236  file_time=0
+2 rank, [512], L=1  all_time=9.10453  comput_time=7.74742  eps_time=1.35481  file_time=0
+0 rank, [512], L=1  all_time=9.10485  comput_time=7.74236  eps_time=1.36018  file_time=0
+[512], L=3.14159
+Total residue = 16.9284	avg reside=6.63824e-09
+Total minimum = 0	Total maximum = 7.17498e-08
+3 rank, [512], L=3.14159  all_time=9.0994  comput_time=7.75475  eps_time=1.34248  file_time=0
+1 rank, [512], L=3.14159  all_time=9.09986  comput_time=7.7458  eps_time=1.35176  file_time=0
+2 rank, [512], L=3.14159  all_time=9.09983  comput_time=7.74427  eps_time=1.35334  file_time=0
+0 rank, [512], L=3.14159  all_time=9.0998  comput_time=7.73827  eps_time=1.35919  file_time=0
+
+=== n=8, run  ===
+Mul1 2	Mul2 2	Mul3 2
+[128], L=1
+Total residue = 65.2982	avg reside=1.63877e-06
+Total minimum = 0	Total maximum = 1.75784e-05
+2 rank, [128], L=1  all_time=0.0663163  comput_time=0.0573216  eps_time=0.00854605  file_time=0
+5 rank, [128], L=1  all_time=0.0661311  comput_time=0.0574994  eps_time=0.00838403  file_time=0
+0 rank, [128], L=1  all_time=0.0663364  comput_time=0.0574015  eps_time=0.00844413  file_time=0
+7 rank, [128], L=1  all_time=0.0661557  comput_time=0.0574935  eps_time=0.00837729  file_time=0
+1 rank, [128], L=1  all_time=0.0664278  comput_time=0.053734  eps_time=0.0123459  file_time=0
+4 rank, [128], L=1  all_time=0.0664375  comput_time=0.0537066  eps_time=0.0123617  file_time=0
+3 rank, [128], L=1  all_time=0.0664526  comput_time=0.0537072  eps_time=0.0123661  file_time=0
+6 rank, [128], L=1  all_time=0.0663683  comput_time=0.0536651  eps_time=0.0123994  file_time=0
+[128], L=3.14159
+Total residue = 65.2982	avg reside=1.63877e-06
+Total minimum = 0	Total maximum = 1.75784e-05
+0 rank, [128], L=3.14159  all_time=0.0543132  comput_time=0.0460882  eps_time=0.00819122  file_time=0
+1 rank, [128], L=3.14159  all_time=0.0541788  comput_time=0.0455309  eps_time=0.00864138  file_time=0
+2 rank, [128], L=3.14159  all_time=0.0543093  comput_time=0.0460612  eps_time=0.00823632  file_time=0
+4 rank, [128], L=3.14159  all_time=0.0541994  comput_time=0.0444755  eps_time=0.00970572  file_time=0
+3 rank, [128], L=3.14159  all_time=0.0541668  comput_time=0.0454323  eps_time=0.0087276  file_time=0
+5 rank, [128], L=3.14159  all_time=0.0544795  comput_time=0.0463472  eps_time=0.00812247  file_time=0
+6 rank, [128], L=3.14159  all_time=0.0542386  comput_time=0.044495  eps_time=0.00972796  file_time=0
+7 rank, [128], L=3.14159  all_time=0.0544586  comput_time=0.0463351  eps_time=0.00811789  file_time=0
+[256], L=1
+Total residue = 33.6415	avg reside=1.05536e-07
+Total minimum = 0	Total maximum = 1.14179e-06
+1 rank, [256], L=1  all_time=0.559048  comput_time=0.472346  eps_time=0.0863449  file_time=0
+5 rank, [256], L=1  all_time=0.559076  comput_time=0.472318  eps_time=0.0863745  file_time=0
+2 rank, [256], L=1  all_time=0.559109  comput_time=0.473034  eps_time=0.0856312  file_time=0
+7 rank, [256], L=1  all_time=0.559091  comput_time=0.472179  eps_time=0.0865291  file_time=0
+3 rank, [256], L=1  all_time=0.559085  comput_time=0.472136  eps_time=0.0865776  file_time=0
+4 rank, [256], L=1  all_time=0.559131  comput_time=0.473368  eps_time=0.0853128  file_time=0
+0 rank, [256], L=1  all_time=0.559143  comput_time=0.472633  eps_time=0.0860325  file_time=0
+6 rank, [256], L=1  all_time=0.559192  comput_time=0.471844  eps_time=0.0868995  file_time=0
+[256], L=3.14159
+Total residue = 33.6415	avg reside=1.05536e-07
+Total minimum = 0	Total maximum = 1.14179e-06
+1 rank, [256], L=3.14159  all_time=0.558531  comput_time=0.472524  eps_time=0.0857718  file_time=0
+2 rank, [256], L=3.14159  all_time=0.558541  comput_time=0.472101  eps_time=0.0861973  file_time=0
+4 rank, [256], L=3.14159  all_time=0.558516  comput_time=0.47311  eps_time=0.0850902  file_time=0
+3 rank, [256], L=3.14159  all_time=0.558527  comput_time=0.472231  eps_time=0.0860733  file_time=0
+5 rank, [256], L=3.14159  all_time=0.558561  comput_time=0.471811  eps_time=0.0865058  file_time=0
+0 rank, [256], L=3.14159  all_time=0.558579  comput_time=0.470325  eps_time=0.0880142  file_time=0
+6 rank, [256], L=3.14159  all_time=0.558475  comput_time=0.471165  eps_time=0.0870815  file_time=0
+7 rank, [256], L=3.14159  all_time=0.55856  comput_time=0.472369  eps_time=0.0859407  file_time=0
+[512], L=1
+Total residue = 16.9284	avg reside=6.63824e-09
+Total minimum = 0	Total maximum = 7.17498e-08
+1 rank, [512], L=1  all_time=4.59975  comput_time=3.89442  eps_time=0.70391  file_time=0
+4 rank, [512], L=1  all_time=4.6  comput_time=3.89976  eps_time=0.698259  file_time=0
+2 rank, [512], L=1  all_time=4.59975  comput_time=3.89664  eps_time=0.70142  file_time=0
+5 rank, [512], L=1  all_time=4.60002  comput_time=3.88792  eps_time=0.710754  file_time=0
+3 rank, [512], L=1  all_time=4.59976  comput_time=3.89554  eps_time=0.702852  file_time=0
+6 rank, [512], L=1  all_time=4.6  comput_time=3.88814  eps_time=0.710468  file_time=0
+0 rank, [512], L=1  all_time=4.59996  comput_time=3.89466  eps_time=0.703422  file_time=0
+7 rank, [512], L=1  all_time=4.59997  comput_time=3.89214  eps_time=0.706445  file_time=0
+[512], L=3.14159
+Total residue = 16.9284	avg reside=6.63824e-09
+Total minimum = 0	Total maximum = 7.17498e-08
+2 rank, [512], L=3.14159  all_time=4.60026  comput_time=3.89554  eps_time=0.703314  file_time=0
+7 rank, [512], L=3.14159  all_time=4.60015  comput_time=3.89172  eps_time=0.707125  file_time=0
+3 rank, [512], L=3.14159  all_time=4.60022  comput_time=3.8974  eps_time=0.701428  file_time=0
+5 rank, [512], L=3.14159  all_time=4.60027  comput_time=3.89066  eps_time=0.708309  file_time=0
+1 rank, [512], L=3.14159  all_time=4.60044  comput_time=3.89617  eps_time=0.702894  file_time=0
+4 rank, [512], L=3.14159  all_time=4.60062  comput_time=3.89883  eps_time=0.699682  file_time=0
+0 rank, [512], L=3.14159  all_time=4.60066  comput_time=3.89143  eps_time=0.707462  file_time=0
+6 rank, [512], L=3.14159  all_time=4.60067  comput_time=3.88499  eps_time=0.714346  file_time=0
+
+=== n=16, run  ===
+Mul1 2	Mul2 2	Mul3 4
+[128], L=1
+Total residue = 65.2982	avg reside=1.63877e-06
+Total minimum = 0	Total maximum = 1.75784e-05
+9 rank, [128], L=1  all_time=0.0157458  comput_time=0.0112036  eps_time=0.00434916  file_time=0
+1 rank, [128], L=1  all_time=0.0156078  comput_time=0.0110904  eps_time=0.00431215  file_time=0
+15 rank, [128], L=1  all_time=0.0157251  comput_time=0.0112263  eps_time=0.00432193  file_time=0
+2 rank, [128], L=1  all_time=0.0156063  comput_time=0.0111848  eps_time=0.00421563  file_time=0
+11 rank, [128], L=1  all_time=0.0157493  comput_time=0.0112161  eps_time=0.0043251  file_time=0
+3 rank, [128], L=1  all_time=0.0155795  comput_time=0.0110907  eps_time=0.00429832  file_time=0
+12 rank, [128], L=1  all_time=0.0157932  comput_time=0.011145  eps_time=0.00442907  file_time=0
+5 rank, [128], L=1  all_time=0.0156763  comput_time=0.0112067  eps_time=0.00430255  file_time=0
+13 rank, [128], L=1  all_time=0.0157646  comput_time=0.0112186  eps_time=0.00432819  file_time=0
+7 rank, [128], L=1  all_time=0.0156747  comput_time=0.0112483  eps_time=0.00426165  file_time=0
+14 rank, [128], L=1  all_time=0.0157583  comput_time=0.0111442  eps_time=0.00442365  file_time=0
+4 rank, [128], L=1  all_time=0.0157063  comput_time=0.0113199  eps_time=0.00419824  file_time=0
+10 rank, [128], L=1  all_time=0.0158061  comput_time=0.0111384  eps_time=0.00443485  file_time=0
+6 rank, [128], L=1  all_time=0.01571  comput_time=0.0113087  eps_time=0.00420868  file_time=0
+8 rank, [128], L=1  all_time=0.0158469  comput_time=0.0111189  eps_time=0.0044585  file_time=0
+0 rank, [128], L=1  all_time=0.0157804  comput_time=0.0111452  eps_time=0.00423573  file_time=0
+[128], L=3.14159
+Total residue = 65.2982	avg reside=1.63877e-06
+Total minimum = 0	Total maximum = 1.75784e-05
+0 rank, [128], L=3.14159  all_time=0.0255433  comput_time=0.021374  eps_time=0.00407879  file_time=0
+8 rank, [128], L=3.14159  all_time=0.0254692  comput_time=0.0211624  eps_time=0.00428761  file_time=0
+1 rank, [128], L=3.14159  all_time=0.0256187  comput_time=0.0214794  eps_time=0.00413429  file_time=0
+9 rank, [128], L=3.14159  all_time=0.0255495  comput_time=0.0214107  eps_time=0.00412915  file_time=0
+2 rank, [128], L=3.14159  all_time=0.0256259  comput_time=0.0215379  eps_time=0.0040754  file_time=0
+10 rank, [128], L=3.14159  all_time=0.0254963  comput_time=0.0211851  eps_time=0.00429378  file_time=0
+3 rank, [128], L=3.14159  all_time=0.0256308  comput_time=0.0214935  eps_time=0.00413126  file_time=0
+11 rank, [128], L=3.14159  all_time=0.0255346  comput_time=0.0213855  eps_time=0.00414344  file_time=0
+4 rank, [128], L=3.14159  all_time=0.0255888  comput_time=0.02152  eps_time=0.004052  file_time=0
+12 rank, [128], L=3.14159  all_time=0.0255133  comput_time=0.0212291  eps_time=0.00426877  file_time=0
+5 rank, [128], L=3.14159  all_time=0.0256016  comput_time=0.021456  eps_time=0.00414018  file_time=0
+13 rank, [128], L=3.14159  all_time=0.0255244  comput_time=0.0214114  eps_time=0.00410758  file_time=0
+6 rank, [128], L=3.14159  all_time=0.0255705  comput_time=0.0214869  eps_time=0.0040729  file_time=0
+14 rank, [128], L=3.14159  all_time=0.0255282  comput_time=0.0213137  eps_time=0.00419677  file_time=0
+7 rank, [128], L=3.14159  all_time=0.0255998  comput_time=0.0214969  eps_time=0.0040976  file_time=0
+15 rank, [128], L=3.14159  all_time=0.0255467  comput_time=0.0214122  eps_time=0.00412888  file_time=0
+1 rank, [256], L=1  all_time=0.276022  comput_time=0.227456  eps_time=0.0482368  file_time=0
+2 rank, [256], L=1  all_time=0.275955  comput_time=0.228212  eps_time=0.0474085  file_time=0
+3 rank, [256], L=1  all_time=0.275944  comput_time=0.229217  eps_time=0.0463679  file_time=0
+9 rank, [256], L=1  all_time=0.276302  comput_time=0.227343  eps_time=0.0486569  file_time=0
+[256], L=1
+10 rank, [256], L=1  all_time=0.276353  comput_time=0.226994  eps_time=0.0490431  file_time=0
+Total residue = 33.6415	avg reside=1.05536e-07
+Total minimum = 0	Total maximum = 1.14179e-06
+11 rank, [256], L=1  all_time=0.276377  comput_time=0.227125  eps_time=0.0488748  file_time=0
+7 rank, [256], L=1  all_time=0.276179  comput_time=0.228379  eps_time=0.0474889  file_time=0
+13 rank, [256], L=1  all_time=0.276335  comput_time=0.227283  eps_time=0.0486655  file_time=0
+6 rank, [256], L=1  all_time=0.276191  comput_time=0.229061  eps_time=0.0468227  file_time=0
+15 rank, [256], L=1  all_time=0.276284  comput_time=0.22662  eps_time=0.0493604  file_time=0
+5 rank, [256], L=1  all_time=0.276218  comput_time=0.22834  eps_time=0.0475072  file_time=0
+12 rank, [256], L=1  all_time=0.276412  comput_time=0.227125  eps_time=0.048911  file_time=0
+4 rank, [256], L=1  all_time=0.276229  comput_time=0.228425  eps_time=0.0474973  file_time=0
+14 rank, [256], L=1  all_time=0.276396  comput_time=0.227407  eps_time=0.0486212  file_time=0
+0 rank, [256], L=1  all_time=0.276375  comput_time=0.228205  eps_time=0.0473489  file_time=0
+8 rank, [256], L=1  all_time=0.276453  comput_time=0.227821  eps_time=0.0481795  file_time=0
+1 rank, [256], L=3.14159  all_time=0.278492  comput_time=0.231335  eps_time=0.0471437  file_time=0
+2 rank, [256], L=3.14159  all_time=0.278529  comput_time=0.231946  eps_time=0.046565  file_time=0
+3 rank, [256], L=3.14159  all_time=0.278511  comput_time=0.232079  eps_time=0.0464111  file_time=0
+9 rank, [256], L=3.14159  all_time=0.278378  comput_time=0.231352  eps_time=0.0470158  file_time=0
+7 rank, [256], L=3.14159  all_time=0.278437  comput_time=0.231876  eps_time=0.0465518  file_time=0
+10 rank, [256], L=3.14159  all_time=0.278405  comput_time=0.230334  eps_time=0.0479841  file_time=0
+6 rank, [256], L=3.14159  all_time=0.278433  comput_time=0.231515  eps_time=0.0469031  file_time=0
+11 rank, [256], L=3.14159  all_time=0.278387  comput_time=0.229061  eps_time=0.0493182  file_time=0
+5 rank, [256], L=3.14159  all_time=0.278445  comput_time=0.231242  eps_time=0.0471935  file_time=0
+12 rank, [256], L=3.14159  all_time=0.278368  comput_time=0.230156  eps_time=0.0481953  file_time=0
+4 rank, [256], L=3.14159  all_time=0.278425  comput_time=0.231674  eps_time=0.0467162  file_time=0
+13 rank, [256], L=3.14159  all_time=0.27842  comput_time=0.230572  eps_time=0.0478337  file_time=0
+[256], L=3.14159
+Total residue = 33.6415	avg reside=1.05536e-07
+Total minimum = 0	Total maximum = 1.14179e-06
+0 rank, [256], L=3.14159  all_time=0.278422  comput_time=0.231236  eps_time=0.0468412  file_time=0
+14 rank, [256], L=3.14159  all_time=0.278296  comput_time=0.231047  eps_time=0.0472307  file_time=0
+15 rank, [256], L=3.14159  all_time=0.278385  comput_time=0.230921  eps_time=0.0474491  file_time=0
+8 rank, [256], L=3.14159  all_time=0.278323  comput_time=0.229595  eps_time=0.0486938  file_time=0
+1 rank, [512], L=1  all_time=2.37072  comput_time=1.96033  eps_time=0.40953  file_time=0
+2 rank, [512], L=1  all_time=2.3707  comput_time=1.96854  eps_time=0.401012  file_time=0
+3 rank, [512], L=1  all_time=2.37072  comput_time=1.9652  eps_time=0.404654  file_time=0
+5 rank, [512], L=1  all_time=2.37165  comput_time=1.96445  eps_time=0.406437  file_time=0
+9 rank, [512], L=1  all_time=2.37169  comput_time=1.96532  eps_time=0.405567  file_time=0
+[512], L=1
+13 rank, [512], L=1  all_time=2.37161  comput_time=1.96458  eps_time=0.406296  file_time=0
+7 rank, [512], L=1  all_time=2.37201  comput_time=1.96183  eps_time=0.409366  file_time=0
+15 rank, [512], L=1  all_time=2.37186  comput_time=1.9619  eps_time=0.409199  file_time=0
+Total residue = 16.9284	avg reside=6.63824e-09
+Total minimum = 0	Total maximum = 7.17498e-08
+11 rank, [512], L=1  all_time=2.37241  comput_time=1.95342  eps_time=0.418274  file_time=0
+4 rank, [512], L=1  all_time=2.37206  comput_time=1.96283  eps_time=0.408335  file_time=0
+8 rank, [512], L=1  all_time=2.37265  comput_time=1.95469  eps_time=0.417109  file_time=0
+6 rank, [512], L=1  all_time=2.37216  comput_time=1.96612  eps_time=0.4052  file_time=0
+10 rank, [512], L=1  all_time=2.37262  comput_time=1.95726  eps_time=0.414499  file_time=0
+0 rank, [512], L=1  all_time=2.37255  comput_time=1.96944  eps_time=0.399723  file_time=0
+12 rank, [512], L=1  all_time=2.37261  comput_time=1.95852  eps_time=0.41308  file_time=0
+14 rank, [512], L=1  all_time=2.37272  comput_time=1.95671  eps_time=0.415154  file_time=0
+2 rank, [512], L=3.14159  all_time=2.37289  comput_time=1.96993  eps_time=0.402043  file_time=0
+3 rank, [512], L=3.14159  all_time=2.37297  comput_time=1.96868  eps_time=0.403374  file_time=0
+1 rank, [512], L=3.14159  all_time=2.3732  comput_time=1.96233  eps_time=0.410036  file_time=0
+[512], L=3.14159
+Total residue = 16.9284	avg reside=6.63824e-09
+Total minimum = 0	Total maximum = 7.17498e-08
+5 rank, [512], L=3.14159  all_time=2.37296  comput_time=1.96271  eps_time=0.409488  file_time=0
+9 rank, [512], L=3.14159  all_time=2.37316  comput_time=1.96059  eps_time=0.411752  file_time=0
+7 rank, [512], L=3.14159  all_time=2.37279  comput_time=1.96206  eps_time=0.409947  file_time=0
+13 rank, [512], L=3.14159  all_time=2.37324  comput_time=1.96025  eps_time=0.412175  file_time=0
+6 rank, [512], L=3.14159  all_time=2.37265  comput_time=1.96443  eps_time=0.407361  file_time=0
+10 rank, [512], L=3.14159  all_time=2.37242  comput_time=1.96078  eps_time=0.410762  file_time=0
+4 rank, [512], L=3.14159  all_time=2.37275  comput_time=1.96328  eps_time=0.408464  file_time=0
+11 rank, [512], L=3.14159  all_time=2.37268  comput_time=1.95618  eps_time=0.415607  file_time=0
+0 rank, [512], L=3.14159  all_time=2.3726  comput_time=1.9702  eps_time=0.39932  file_time=0
+15 rank, [512], L=3.14159  all_time=2.37333  comput_time=1.95923  eps_time=0.413303  file_time=0
+12 rank, [512], L=3.14159  all_time=2.37253  comput_time=1.9621  eps_time=0.409259  file_time=0
+14 rank, [512], L=3.14159  all_time=2.37254  comput_time=1.95888  eps_time=0.412666  file_time=0
+8 rank, [512], L=3.14159  all_time=2.37259  comput_time=1.95343  eps_time=0.418285  file_time=0
+
+=== n=32, run  ===
+Mul1 2	Mul2 4	Mul3 4
+3 rank, [128], L=1  all_time=0.0167499  comput_time=0.0143172  eps_time=0.00233574  file_time=0
+9 rank, [128], L=1  all_time=0.0167544  comput_time=0.0143315  eps_time=0.00233055  file_time=0
+1 rank, [128], L=1  all_time=0.0167547  comput_time=0.014309  eps_time=0.0023371  file_time=0
+17 rank, [128], L=1  all_time=0.0165428  comput_time=0.0132837  eps_time=0.00312354  file_time=0
+2 rank, [128], L=1  all_time=0.0167626  comput_time=0.0145186  eps_time=0.00213399  file_time=0
+18 rank, [128], L=1  all_time=0.0168116  comput_time=0.0145547  eps_time=0.00212937  file_time=0
+6 rank, [128], L=1  all_time=0.0167666  comput_time=0.0145443  eps_time=0.00212498  file_time=0
+19 rank, [128], L=1  all_time=0.0167909  comput_time=0.0145661  eps_time=0.0021119  file_time=0
+7 rank, [128], L=1  all_time=0.0167595  comput_time=0.0143364  eps_time=0.00232611  file_time=0
+20 rank, [128], L=1  all_time=0.0168517  comput_time=0.0145549  eps_time=0.00212983  file_time=0
+13 rank, [128], L=1  all_time=0.0167211  comput_time=0.0143137  eps_time=0.00231538  file_time=0
+21 rank, [128], L=1  all_time=0.0167762  comput_time=0.0145479  eps_time=0.00213358  file_time=0
+15 rank, [128], L=1  all_time=0.0163263  comput_time=0.0139243  eps_time=0.0023105  file_time=0
+23 rank, [128], L=1  all_time=0.0161902  comput_time=0.0139728  eps_time=0.00212065  file_time=0
+4 rank, [128], L=1  all_time=0.0168277  comput_time=0.0145559  eps_time=0.00212446  file_time=0
+25 rank, [128], L=1  all_time=0.0166181  comput_time=0.0143856  eps_time=0.0021071  file_time=0
+12 rank, [128], L=1  all_time=0.0168076  comput_time=0.0145536  eps_time=0.00210708  file_time=0
+26 rank, [128], L=1  all_time=0.0166121  comput_time=0.0143425  eps_time=0.00212133  file_time=0
+8 rank, [128], L=1  all_time=0.0168437  comput_time=0.014558  eps_time=0.00210525  file_time=0
+27 rank, [128], L=1  all_time=0.0165566  comput_time=0.0133338  eps_time=0.00309819  file_time=0
+5 rank, [128], L=1  all_time=0.0165  comput_time=0.0129315  eps_time=0.0034291  file_time=0
+29 rank, [128], L=1  all_time=0.0161958  comput_time=0.0139867  eps_time=0.00210984  file_time=0
+11 rank, [128], L=1  all_time=0.0164396  comput_time=0.0128973  eps_time=0.00341248  file_time=0
+30 rank, [128], L=1  all_time=0.0162052  comput_time=0.0139945  eps_time=0.00210155  file_time=0
+10 rank, [128], L=1  all_time=0.0164644  comput_time=0.0131927  eps_time=0.003121  file_time=0
+31 rank, [128], L=1  all_time=0.0161814  comput_time=0.0139696  eps_time=0.00211728  file_time=0
+14 rank, [128], L=1  all_time=0.0164241  comput_time=0.013184  eps_time=0.00310547  file_time=0
+16 rank, [128], L=1  all_time=0.0168838  comput_time=0.0145479  eps_time=0.00213229  file_time=0
+[128], L=1
+Total residue = 65.2982	avg reside=1.63877e-06
+Total minimum = 0	Total maximum = 1.75784e-05
+0 rank, [128], L=1  all_time=0.0178373  comput_time=0.0144863  eps_time=0.00213888  file_time=0
+22 rank, [128], L=1  all_time=0.0163077  comput_time=0.012933  eps_time=0.00322582  file_time=0
+24 rank, [128], L=1  all_time=0.0167055  comput_time=0.014372  eps_time=0.00212823  file_time=0
+28 rank, [128], L=1  all_time=0.0163051  comput_time=0.0129222  eps_time=0.003233  file_time=0
+1 rank, [128], L=3.14159  all_time=0.0154248  comput_time=0.0133615  eps_time=0.00205826  file_time=0
+3 rank, [128], L=3.14159  all_time=0.0154306  comput_time=0.0133758  eps_time=0.00205014  file_time=0
+17 rank, [128], L=3.14159  all_time=0.0154104  comput_time=0.012339  eps_time=0.00306452  file_time=0
+9 rank, [128], L=3.14159  all_time=0.0154476  comput_time=0.0134148  eps_time=0.00202826  file_time=0
+18 rank, [128], L=3.14159  all_time=0.0154194  comput_time=0.013365  eps_time=0.00204425  file_time=0
+2 rank, [128], L=3.14159  all_time=0.0154385  comput_time=0.0133774  eps_time=0.00205095  file_time=0
+19 rank, [128], L=3.14159  all_time=0.0154088  comput_time=0.0133682  eps_time=0.00203598  file_time=0
+6 rank, [128], L=3.14159  all_time=0.0154534  comput_time=0.0134016  eps_time=0.00204254  file_time=0
+21 rank, [128], L=3.14159  all_time=0.0154295  comput_time=0.013374  eps_time=0.00205079  file_time=0
+7 rank, [128], L=3.14159  all_time=0.0154486  comput_time=0.0133949  eps_time=0.00204889  file_time=0
+23 rank, [128], L=3.14159  all_time=0.0154328  comput_time=0.0133787  eps_time=0.0020498  file_time=0
+13 rank, [128], L=3.14159  all_time=0.0154522  comput_time=0.0134006  eps_time=0.00204763  file_time=0
+25 rank, [128], L=3.14159  all_time=0.0154084  comput_time=0.0133681  eps_time=0.00203567  file_time=0
+15 rank, [128], L=3.14159  all_time=0.0154592  comput_time=0.0133844  eps_time=0.00206919  file_time=0
+26 rank, [128], L=3.14159  all_time=0.0154545  comput_time=0.0133539  eps_time=0.00204875  file_time=0
+4 rank, [128], L=3.14159  all_time=0.0154547  comput_time=0.0133499  eps_time=0.0020492  file_time=0
+27 rank, [128], L=3.14159  all_time=0.0154166  comput_time=0.0123749  eps_time=0.00303534  file_time=0
+5 rank, [128], L=3.14159  all_time=0.0154065  comput_time=0.0123465  eps_time=0.00305259  file_time=0
+29 rank, [128], L=3.14159  all_time=0.0154362  comput_time=0.0133837  eps_time=0.00204788  file_time=0
+11 rank, [128], L=3.14159  all_time=0.0154107  comput_time=0.0123516  eps_time=0.00305293  file_time=0
+30 rank, [128], L=3.14159  all_time=0.015444  comput_time=0.0133906  eps_time=0.0020422  file_time=0
+[128], L=3.14159
+31 rank, [128], L=3.14159  all_time=0.0154368  comput_time=0.0133925  eps_time=0.00203979  file_time=0
+8 rank, [128], L=3.14159  all_time=0.0154787  comput_time=0.0133328  eps_time=0.00203497  file_time=0
+16 rank, [128], L=3.14159  all_time=0.0154482  comput_time=0.013302  eps_time=0.00204298  file_time=0
+10 rank, [128], L=3.14159  all_time=0.0154121  comput_time=0.0123225  eps_time=0.00306642  file_time=0
+20 rank, [128], L=3.14159  all_time=0.0154501  comput_time=0.0133223  eps_time=0.00205344  file_time=0
+12 rank, [128], L=3.14159  all_time=0.015483  comput_time=0.0133723  eps_time=0.00202942  file_time=0
+22 rank, [128], L=3.14159  all_time=0.0154012  comput_time=0.0120476  eps_time=0.00334056  file_time=0
+14 rank, [128], L=3.14159  all_time=0.0154333  comput_time=0.0123591  eps_time=0.00306216  file_time=0
+24 rank, [128], L=3.14159  all_time=0.0154448  comput_time=0.0133077  eps_time=0.00203605  file_time=0
+Total residue = 65.2982	avg reside=1.63877e-06
+Total minimum = 0	Total maximum = 1.75784e-05
+0 rank, [128], L=3.14159  all_time=0.0145051  comput_time=0.0123028  eps_time=0.00205215  file_time=0
+28 rank, [128], L=3.14159  all_time=0.0154041  comput_time=0.012034  eps_time=0.00335043  file_time=0
+[256], L=1
+Total residue = 33.6415	avg reside=1.05536e-07
+Total minimum = 0	Total maximum = 1.14179e-06
+1 rank, [256], L=1  all_time=0.161952  comput_time=0.134585  eps_time=0.0269713  file_time=0
+3 rank, [256], L=1  all_time=0.161981  comput_time=0.133843  eps_time=0.0278128  file_time=0
+17 rank, [256], L=1  all_time=0.161836  comput_time=0.126766  eps_time=0.0347939  file_time=0
+7 rank, [256], L=1  all_time=0.16199  comput_time=0.134132  eps_time=0.0275678  file_time=0
+19 rank, [256], L=1  all_time=0.161983  comput_time=0.1336  eps_time=0.0281198  file_time=0
+9 rank, [256], L=1  all_time=0.161984  comput_time=0.133202  eps_time=0.0285002  file_time=0
+25 rank, [256], L=1  all_time=0.161952  comput_time=0.133935  eps_time=0.0277098  file_time=0
+2 rank, [256], L=1  all_time=0.162057  comput_time=0.132878  eps_time=0.0288642  file_time=0
+27 rank, [256], L=1  all_time=0.16196  comput_time=0.126769  eps_time=0.0349021  file_time=0
+6 rank, [256], L=1  all_time=0.162062  comput_time=0.134186  eps_time=0.0275338  file_time=0
+26 rank, [256], L=1  all_time=0.162012  comput_time=0.13298  eps_time=0.0287507  file_time=0
+4 rank, [256], L=1  all_time=0.162042  comput_time=0.133615  eps_time=0.0281115  file_time=0
+18 rank, [256], L=1  all_time=0.162098  comput_time=0.133878  eps_time=0.0278904  file_time=0
+5 rank, [256], L=1  all_time=0.162095  comput_time=0.124521  eps_time=0.0371357  file_time=0
+23 rank, [256], L=1  all_time=0.162127  comput_time=0.133294  eps_time=0.0285801  file_time=0
+11 rank, [256], L=1  all_time=0.162106  comput_time=0.12463  eps_time=0.0370424  file_time=0
+29 rank, [256], L=1  all_time=0.162134  comput_time=0.132992  eps_time=0.028897  file_time=0
+14 rank, [256], L=1  all_time=0.162075  comput_time=0.123439  eps_time=0.0382604  file_time=0
+22 rank, [256], L=1  all_time=0.162084  comput_time=0.127082  eps_time=0.0347039  file_time=0
+15 rank, [256], L=1  all_time=0.162166  comput_time=0.133877  eps_time=0.0279186  file_time=0
+21 rank, [256], L=1  all_time=0.162177  comput_time=0.132593  eps_time=0.0292877  file_time=0
+10 rank, [256], L=1  all_time=0.162104  comput_time=0.122218  eps_time=0.0395264  file_time=0
+24 rank, [256], L=1  all_time=0.162155  comput_time=0.13375  eps_time=0.0278186  file_time=0
+13 rank, [256], L=1  all_time=0.162196  comput_time=0.133686  eps_time=0.028135  file_time=0
+31 rank, [256], L=1  all_time=0.162221  comput_time=0.132688  eps_time=0.0292039  file_time=0
+0 rank, [256], L=1  all_time=0.162127  comput_time=0.134376  eps_time=0.027026  file_time=0
+20 rank, [256], L=1  all_time=0.162162  comput_time=0.133325  eps_time=0.0284134  file_time=0
+12 rank, [256], L=1  all_time=0.162149  comput_time=0.133104  eps_time=0.0286645  file_time=0
+30 rank, [256], L=1  all_time=0.162223  comput_time=0.133387  eps_time=0.0284643  file_time=0
+8 rank, [256], L=1  all_time=0.162163  comput_time=0.134044  eps_time=0.0275099  file_time=0
+16 rank, [256], L=1  all_time=0.162251  comput_time=0.133764  eps_time=0.0277931  file_time=0
+28 rank, [256], L=1  all_time=0.162233  comput_time=0.126974  eps_time=0.0347906  file_time=0
+1 rank, [256], L=3.14159  all_time=0.136803  comput_time=0.110265  eps_time=0.026523  file_time=0
+3 rank, [256], L=3.14159  all_time=0.137048  comput_time=0.109395  eps_time=0.0276455  file_time=0
+9 rank, [256], L=3.14159  all_time=0.137026  comput_time=0.108813  eps_time=0.0282031  file_time=0
+17 rank, [256], L=3.14159  all_time=0.137064  comput_time=0.111092  eps_time=0.0259581  file_time=0
+2 rank, [256], L=3.14159  all_time=0.136984  comput_time=0.108814  eps_time=0.0281485  file_time=0
+25 rank, [256], L=3.14159  all_time=0.13705  comput_time=0.110737  eps_time=0.0263039  file_time=0
+5 rank, [256], L=3.14159  all_time=0.136929  comput_time=0.108529  eps_time=0.02839  file_time=0
+19 rank, [256], L=3.14159  all_time=0.137182  comput_time=0.108482  eps_time=0.0286917  file_time=0
+7 rank, [256], L=3.14159  all_time=0.13713  comput_time=0.10911  eps_time=0.0280118  file_time=0
+18 rank, [256], L=3.14159  all_time=0.137059  comput_time=0.108848  eps_time=0.0281586  file_time=0
+4 rank, [256], L=3.14159  all_time=0.137041  comput_time=0.108521  eps_time=0.0284625  file_time=0
+27 rank, [256], L=3.14159  all_time=0.137192  comput_time=0.108156  eps_time=0.0290271  file_time=0
+6 rank, [256], L=3.14159  all_time=0.13707  comput_time=0.108684  eps_time=0.0283706  file_time=0
+26 rank, [256], L=3.14159  all_time=0.137147  comput_time=0.108334  eps_time=0.0287432  file_time=0
+11 rank, [256], L=3.14159  all_time=0.136999  comput_time=0.108198  eps_time=0.0287918  file_time=0
+21 rank, [256], L=3.14159  all_time=0.137061  comput_time=0.108758  eps_time=0.0282952  file_time=0
+10 rank, [256], L=3.14159  all_time=0.136974  comput_time=0.107674  eps_time=0.0292826  file_time=0
+29 rank, [256], L=3.14159  all_time=0.137117  comput_time=0.10814  eps_time=0.0289683  file_time=0
+13 rank, [256], L=3.14159  all_time=0.137015  comput_time=0.107721  eps_time=0.0292855  file_time=0
+23 rank, [256], L=3.14159  all_time=0.137138  comput_time=0.108375  eps_time=0.028755  file_time=0
+14 rank, [256], L=3.14159  all_time=0.137063  comput_time=0.108593  eps_time=0.0283579  file_time=0
+28 rank, [256], L=3.14159  all_time=0.136965  comput_time=0.108061  eps_time=0.0288554  file_time=0
+15 rank, [256], L=3.14159  all_time=0.137055  comput_time=0.108191  eps_time=0.0288544  file_time=0
+30 rank, [256], L=3.14159  all_time=0.137042  comput_time=0.108242  eps_time=0.0287278  file_time=0
+8 rank, [256], L=3.14159  all_time=0.136987  comput_time=0.109409  eps_time=0.0272892  file_time=0
+31 rank, [256], L=3.14159  all_time=0.137052  comput_time=0.107882  eps_time=0.0291618  file_time=0
+12 rank, [256], L=3.14159  all_time=0.137001  comput_time=0.10832  eps_time=0.0286086  file_time=0
+16 rank, [256], L=3.14159  all_time=0.13696  comput_time=0.10982  eps_time=0.026849  file_time=0
+[256], L=3.14159
+Total residue = 33.6415	avg reside=1.05536e-07
+Total minimum = 0	Total maximum = 1.14179e-06
+0 rank, [256], L=3.14159  all_time=0.137097  comput_time=0.110256  eps_time=0.0262523  file_time=0
+20 rank, [256], L=3.14159  all_time=0.137047  comput_time=0.107927  eps_time=0.0290497  file_time=0
+22 rank, [256], L=3.14159  all_time=0.137116  comput_time=0.107735  eps_time=0.0293635  file_time=0
+24 rank, [256], L=3.14159  all_time=0.137055  comput_time=0.110611  eps_time=0.0261198  file_time=0
+1 rank, [512], L=1  all_time=1.24874  comput_time=0.994294  eps_time=0.253831  file_time=0
+9 rank, [512], L=1  all_time=1.2492  comput_time=0.989525  eps_time=0.259094  file_time=0
+17 rank, [512], L=1  all_time=1.24881  comput_time=1.00103  eps_time=0.247237  file_time=0
+25 rank, [512], L=1  all_time=1.249  comput_time=0.991736  eps_time=0.256753  file_time=0
+2 rank, [512], L=1  all_time=1.24978  comput_time=0.997702  eps_time=0.251066  file_time=0
+27 rank, [512], L=1  all_time=1.24984  comput_time=0.990556  eps_time=0.258771  file_time=0
+3 rank, [512], L=1  all_time=1.24986  comput_time=0.990662  eps_time=0.258596  file_time=0
+6 rank, [512], L=1  all_time=1.24969  comput_time=0.993873  eps_time=0.255083  file_time=0
+18 rank, [512], L=1  all_time=1.25004  comput_time=0.992482  eps_time=0.256847  file_time=0
+7 rank, [512], L=1  all_time=1.24977  comput_time=0.990126  eps_time=0.259074  file_time=0
+19 rank, [512], L=1  all_time=1.25008  comput_time=0.987533  eps_time=0.262045  file_time=0
+4 rank, [512], L=1  all_time=1.24981  comput_time=0.99359  eps_time=0.255318  file_time=0
+26 rank, [512], L=1  all_time=1.25  comput_time=0.989646  eps_time=0.259856  file_time=0
+5 rank, [512], L=1  all_time=1.25002  comput_time=0.991898  eps_time=0.257419  file_time=0
+23 rank, [512], L=1  all_time=1.25023  comput_time=0.991046  eps_time=0.258696  file_time=0
+[512], L=1
+21 rank, [512], L=1  all_time=1.25033  comput_time=0.985613  eps_time=0.264175  file_time=0
+Total residue = 16.9284	avg reside=6.63824e-09
+22 rank, [512], L=1  all_time=1.25029  comput_time=0.989758  eps_time=0.259748  file_time=0
+Total minimum = 0	Total maximum = 7.17498e-08
+20 rank, [512], L=1  all_time=1.25032  comput_time=0.992211  eps_time=0.257133  file_time=0
+13 rank, [512], L=1  all_time=1.24997  comput_time=0.992112  eps_time=0.257238  file_time=0
+29 rank, [512], L=1  all_time=1.25035  comput_time=0.986938  eps_time=0.262904  file_time=0
+11 rank, [512], L=1  all_time=1.25009  comput_time=0.985798  eps_time=0.263739  file_time=0
+31 rank, [512], L=1  all_time=1.25035  comput_time=0.986042  eps_time=0.26378  file_time=0
+10 rank, [512], L=1  all_time=1.25021  comput_time=0.988199  eps_time=0.261033  file_time=0
+30 rank, [512], L=1  all_time=1.25041  comput_time=0.992606  eps_time=0.256709  file_time=0
+12 rank, [512], L=1  all_time=1.25016  comput_time=0.992707  eps_time=0.256481  file_time=0
+16 rank, [512], L=1  all_time=1.25042  comput_time=0.995864  eps_time=0.252267  file_time=0
+14 rank, [512], L=1  all_time=1.25017  comput_time=0.992265  eps_time=0.257004  file_time=0
+24 rank, [512], L=1  all_time=1.25044  comput_time=1.00143  eps_time=0.246368  file_time=0
+15 rank, [512], L=1  all_time=1.25018  comput_time=0.988976  eps_time=0.260594  file_time=0
+28 rank, [512], L=1  all_time=1.25046  comput_time=0.998321  eps_time=0.250758  file_time=0
+8 rank, [512], L=1  all_time=1.25018  comput_time=0.994864  eps_time=0.253056  file_time=0
+0 rank, [512], L=1  all_time=1.25038  comput_time=0.997853  eps_time=0.249367  file_time=0
+1 rank, [512], L=3.14159  all_time=1.24977  comput_time=0.99558  eps_time=0.253542  file_time=0
+9 rank, [512], L=3.14159  all_time=1.24961  comput_time=0.992697  eps_time=0.256341  file_time=0
+25 rank, [512], L=3.14159  all_time=1.2493  comput_time=1.00122  eps_time=0.247485  file_time=0
+17 rank, [512], L=3.14159  all_time=1.24969  comput_time=0.996111  eps_time=0.253059  file_time=0
+3 rank, [512], L=3.14159  all_time=1.24971  comput_time=0.991693  eps_time=0.257492  file_time=0
+19 rank, [512], L=3.14159  all_time=1.24933  comput_time=0.995932  eps_time=0.25292  file_time=0
+2 rank, [512], L=3.14159  all_time=1.24981  comput_time=0.99739  eps_time=0.251639  file_time=0
+18 rank, [512], L=3.14159  all_time=1.24951  comput_time=0.993195  eps_time=0.255796  file_time=0
+5 rank, [512], L=3.14159  all_time=1.24969  comput_time=0.992871  eps_time=0.256257  file_time=0
+27 rank, [512], L=3.14159  all_time=1.24985  comput_time=0.991709  eps_time=0.257649  file_time=0
+7 rank, [512], L=3.14159  all_time=1.25003  comput_time=0.98759  eps_time=0.261919  file_time=0
+29 rank, [512], L=3.14159  all_time=1.24949  comput_time=0.991875  eps_time=0.257178  file_time=0
+4 rank, [512], L=3.14159  all_time=1.24999  comput_time=0.992952  eps_time=0.256355  file_time=0
+23 rank, [512], L=3.14159  all_time=1.24965  comput_time=0.99125  eps_time=0.257932  file_time=0
+6 rank, [512], L=3.14159  all_time=1.25012  comput_time=0.996319  eps_time=0.253034  file_time=0
+22 rank, [512], L=3.14159  all_time=1.24959  comput_time=0.989658  eps_time=0.25939  file_time=0
+[512], L=3.14159
+Total residue = 16.9284	avg reside=6.63824e-09
+Total minimum = 0	Total maximum = 7.17498e-08
+26 rank, [512], L=3.14159  all_time=1.24999  comput_time=0.986622  eps_time=0.26286  file_time=0
+13 rank, [512], L=3.14159  all_time=1.24994  comput_time=0.991149  eps_time=0.258212  file_time=0
+31 rank, [512], L=3.14159  all_time=1.24971  comput_time=0.984722  eps_time=0.26455  file_time=0
+10 rank, [512], L=3.14159  all_time=1.24975  comput_time=0.987289  eps_time=0.261834  file_time=0
+21 rank, [512], L=3.14159  all_time=1.24985  comput_time=0.985323  eps_time=0.264064  file_time=0
+11 rank, [512], L=3.14159  all_time=1.24992  comput_time=0.984191  eps_time=0.265146  file_time=0
+28 rank, [512], L=3.14159  all_time=1.24975  comput_time=0.99485  eps_time=0.253905  file_time=0
+14 rank, [512], L=3.14159  all_time=1.2499  comput_time=0.993858  eps_time=0.255179  file_time=0
+30 rank, [512], L=3.14159  all_time=1.24983  comput_time=0.986227  eps_time=0.263012  file_time=0
+8 rank, [512], L=3.14159  all_time=1.24991  comput_time=0.996883  eps_time=0.250409  file_time=0
+24 rank, [512], L=3.14159  all_time=1.24982  comput_time=0.995326  eps_time=0.251835  file_time=0
+12 rank, [512], L=3.14159  all_time=1.24993  comput_time=0.993977  eps_time=0.254774  file_time=0
+16 rank, [512], L=3.14159  all_time=1.24986  comput_time=0.990674  eps_time=0.256957  file_time=0
+15 rank, [512], L=3.14159  all_time=1.24992  comput_time=0.986399  eps_time=0.262965  file_time=0
+20 rank, [512], L=3.14159  all_time=1.24998  comput_time=0.986648  eps_time=0.262731  file_time=0
+0 rank, [512], L=3.14159  all_time=1.24988  comput_time=0.997934  eps_time=0.248748  file_time=0
+

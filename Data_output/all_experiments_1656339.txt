@@ -1,0 +1,607 @@
+===== MPI + CUDA experiments =====
+Job ID: 1656339
+MPI processes: 2
+GPUs: 2
+Date: Sun Dec 13 23:03:43 MSK 2026
+Hosts: polus-c4-ib.bmc.hpc.cs.msu.ru 2 
+
+Sun Dec 13 23:03:43 2026       
++-----------------------------------------------------------------------------+
+| NVIDIA-SMI 440.33.01    Driver Version: 440.33.01    CUDA Version: 10.2     |
+|-------------------------------+----------------------+----------------------+
+| GPU  Name        Persistence-M| Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp  Perf  Pwr:Usage/Cap|         Memory-Usage | GPU-Util  Compute M. |
+|===============================+======================+======================|
+|   0  Tesla P100-SXM2...  Off  | 00000002:01:00.0 Off |                  Off |
+| N/A   26C    P0    30W / 300W |     10MiB / 16280MiB |      0%      Default |
++-------------------------------+----------------------+----------------------+
+|   1  Tesla P100-SXM2...  Off  | 00000006:01:00.0 Off |                  Off |
+| N/A   23C    P0    30W / 300W |     10MiB / 16280MiB |      0%      Default |
++-------------------------------+----------------------+----------------------+
+                                                                               
++-----------------------------------------------------------------------------+
+| Processes:                                                       GPU Memory |
+|  GPU       PID   Type   Process name                             Usage      |
+|=============================================================================|
+|  No running processes found                                                 |
++-----------------------------------------------------------------------------+
+
+=================================
+N=128 L=1 K=20 P=2 GPU=2 REP=1
+Start: Sun Dec 13 23:03:43 MSK 2026
+=================================
+MPI+CUDA wave3d, variant 6. processes=2, GPUs per node=2
+CSV_HEADER,N,L,P,K,overlap,sum_err,avg_err,max_err_all,max_err_last,total,init,shell,inner,pack,d2h,mpi,h2d,unpack,err_kernel,err_host,file_d2h,file_write,final
+
+[N=128, L=1, P=2 (1x1x2), K=20, overlap=1, cuda_aware=0, save=0]
+  h=7.874016e-03  tau=3.636852e-03
+  error: sum|e|=6.529816e+01  avg|e|=1.638768e-06  max|e|(all steps)=1.757838e-05  max|e|(last)=1.757838e-05
+  time, s (max over ranks):
+    total       0.012490
+    init        0.003081
+    shell       0.001297
+    inner       0.000085
+    pack        0.000400
+    d2h         0.000453
+    mpi         0.001271
+    h2d         0.000677
+    unpack      0.000385
+    err_kernel  0.002140
+    err_host    0.000945
+    file_d2h    0.000000
+    file_write  0.000000
+    final       0.001846
+CSV,128,1,2,20,1,6.529816e+01,1.638768e-06,1.757838e-05,1.757838e-05,0.012490,0.003081,0.001297,0.000085,0.000400,0.000453,0.001271,0.000677,0.000385,0.002140,0.000945,0.000000,0.000000,0.001846
+
+program-level times, s: MPI_Init=0.063104  CUDA_ctx_init=0.132218  MPI_Finalize=0.009543
+Exit status: 0
+Finish: Sun Dec 13 23:03:43 MSK 2026
+wall_time_sec 0.498
+
+=================================
+N=128 L=1 K=20 P=2 GPU=2 REP=2
+Start: Sun Dec 13 23:03:43 MSK 2026
+=================================
+MPI+CUDA wave3d, variant 6. processes=2, GPUs per node=2
+CSV_HEADER,N,L,P,K,overlap,sum_err,avg_err,max_err_all,max_err_last,total,init,shell,inner,pack,d2h,mpi,h2d,unpack,err_kernel,err_host,file_d2h,file_write,final
+
+[N=128, L=1, P=2 (1x1x2), K=20, overlap=1, cuda_aware=0, save=0]
+  h=7.874016e-03  tau=3.636852e-03
+  error: sum|e|=6.529816e+01  avg|e|=1.638768e-06  max|e|(all steps)=1.757838e-05  max|e|(last)=1.757838e-05
+  time, s (max over ranks):
+    total       0.010514
+    init        0.002448
+    shell       0.001105
+    inner       0.000055
+    pack        0.000295
+    d2h         0.000386
+    mpi         0.001178
+    h2d         0.000601
+    unpack      0.000316
+    err_kernel  0.002050
+    err_host    0.000851
+    file_d2h    0.000000
+    file_write  0.000000
+    final       0.001441
+CSV,128,1,2,20,1,6.529816e+01,1.638768e-06,1.757838e-05,1.757838e-05,0.010514,0.002448,0.001105,0.000055,0.000295,0.000386,0.001178,0.000601,0.000316,0.002050,0.000851,0.000000,0.000000,0.001441
+
+program-level times, s: MPI_Init=0.062982  CUDA_ctx_init=0.113167  MPI_Finalize=0.008696
+Exit status: 0
+Finish: Sun Dec 13 23:03:44 MSK 2026
+wall_time_sec 0.467
+
+=================================
+N=128 L=1 K=20 P=2 GPU=2 REP=3
+Start: Sun Dec 13 23:03:44 MSK 2026
+=================================
+MPI+CUDA wave3d, variant 6. processes=2, GPUs per node=2
+CSV_HEADER,N,L,P,K,overlap,sum_err,avg_err,max_err_all,max_err_last,total,init,shell,inner,pack,d2h,mpi,h2d,unpack,err_kernel,err_host,file_d2h,file_write,final
+
+[N=128, L=1, P=2 (1x1x2), K=20, overlap=1, cuda_aware=0, save=0]
+  h=7.874016e-03  tau=3.636852e-03
+  error: sum|e|=6.529816e+01  avg|e|=1.638768e-06  max|e|(all steps)=1.757838e-05  max|e|(last)=1.757838e-05
+  time, s (max over ranks):
+    total       0.010567
+    init        0.002468
+    shell       0.001100
+    inner       0.000054
+    pack        0.000298
+    d2h         0.000385
+    mpi         0.001155
+    h2d         0.000596
+    unpack      0.000317
+    err_kernel  0.002052
+    err_host    0.000852
+    file_d2h    0.000000
+    file_write  0.000000
+    final       0.001493
+CSV,128,1,2,20,1,6.529816e+01,1.638768e-06,1.757838e-05,1.757838e-05,0.010567,0.002468,0.001100,0.000054,0.000298,0.000385,0.001155,0.000596,0.000317,0.002052,0.000852,0.000000,0.000000,0.001493
+
+program-level times, s: MPI_Init=0.062821  CUDA_ctx_init=0.112047  MPI_Finalize=0.007960
+Exit status: 0
+Finish: Sun Dec 13 23:03:44 MSK 2026
+wall_time_sec 0.465
+
+=================================
+N=128 L=pi K=20 P=2 GPU=2 REP=1
+Start: Sun Dec 13 23:03:44 MSK 2026
+=================================
+MPI+CUDA wave3d, variant 6. processes=2, GPUs per node=2
+CSV_HEADER,N,L,P,K,overlap,sum_err,avg_err,max_err_all,max_err_last,total,init,shell,inner,pack,d2h,mpi,h2d,unpack,err_kernel,err_host,file_d2h,file_write,final
+
+[N=128, L=pi, P=2 (1x1x2), K=20, overlap=1, cuda_aware=0, save=0]
+  h=2.473695e-02  tau=1.142551e-02
+  error: sum|e|=6.529816e+01  avg|e|=1.638768e-06  max|e|(all steps)=1.757838e-05  max|e|(last)=1.757838e-05
+  time, s (max over ranks):
+    total       0.010294
+    init        0.002258
+    shell       0.001105
+    inner       0.000055
+    pack        0.000294
+    d2h         0.000380
+    mpi         0.001145
+    h2d         0.000593
+    unpack      0.000313
+    err_kernel  0.002048
+    err_host    0.000848
+    file_d2h    0.000000
+    file_write  0.000000
+    final       0.001446
+CSV,128,pi,2,20,1,6.529816e+01,1.638768e-06,1.757838e-05,1.757838e-05,0.010294,0.002258,0.001105,0.000055,0.000294,0.000380,0.001145,0.000593,0.000313,0.002048,0.000848,0.000000,0.000000,0.001446
+
+program-level times, s: MPI_Init=0.062942  CUDA_ctx_init=0.108499  MPI_Finalize=0.008378
+Exit status: 0
+Finish: Sun Dec 13 23:03:45 MSK 2026
+wall_time_sec 0.464
+
+=================================
+N=128 L=pi K=20 P=2 GPU=2 REP=2
+Start: Sun Dec 13 23:03:45 MSK 2026
+=================================
+MPI+CUDA wave3d, variant 6. processes=2, GPUs per node=2
+CSV_HEADER,N,L,P,K,overlap,sum_err,avg_err,max_err_all,max_err_last,total,init,shell,inner,pack,d2h,mpi,h2d,unpack,err_kernel,err_host,file_d2h,file_write,final
+
+[N=128, L=pi, P=2 (1x1x2), K=20, overlap=1, cuda_aware=0, save=0]
+  h=2.473695e-02  tau=1.142551e-02
+  error: sum|e|=6.529816e+01  avg|e|=1.638768e-06  max|e|(all steps)=1.757838e-05  max|e|(last)=1.757838e-05
+  time, s (max over ranks):
+    total       0.010495
+    init        0.002479
+    shell       0.001094
+    inner       0.000055
+    pack        0.000296
+    d2h         0.000385
+    mpi         0.001113
+    h2d         0.000599
+    unpack      0.000317
+    err_kernel  0.002049
+    err_host    0.000851
+    file_d2h    0.000000
+    file_write  0.000000
+    final       0.001451
+CSV,128,pi,2,20,1,6.529816e+01,1.638768e-06,1.757838e-05,1.757838e-05,0.010495,0.002479,0.001094,0.000055,0.000296,0.000385,0.001113,0.000599,0.000317,0.002049,0.000851,0.000000,0.000000,0.001451
+
+program-level times, s: MPI_Init=0.063591  CUDA_ctx_init=0.112615  MPI_Finalize=0.007752
+Exit status: 0
+Finish: Sun Dec 13 23:03:45 MSK 2026
+wall_time_sec 0.469
+
+=================================
+N=128 L=pi K=20 P=2 GPU=2 REP=3
+Start: Sun Dec 13 23:03:45 MSK 2026
+=================================
+MPI+CUDA wave3d, variant 6. processes=2, GPUs per node=2
+CSV_HEADER,N,L,P,K,overlap,sum_err,avg_err,max_err_all,max_err_last,total,init,shell,inner,pack,d2h,mpi,h2d,unpack,err_kernel,err_host,file_d2h,file_write,final
+
+[N=128, L=pi, P=2 (1x1x2), K=20, overlap=1, cuda_aware=0, save=0]
+  h=2.473695e-02  tau=1.142551e-02
+  error: sum|e|=6.529816e+01  avg|e|=1.638768e-06  max|e|(all steps)=1.757838e-05  max|e|(last)=1.757838e-05
+  time, s (max over ranks):
+    total       0.021446
+    init        0.012116
+    shell       0.001263
+    inner       0.000084
+    pack        0.000405
+    d2h         0.000445
+    mpi         0.001237
+    h2d         0.000673
+    unpack      0.000386
+    err_kernel  0.002132
+    err_host    0.000956
+    file_d2h    0.000000
+    file_write  0.000000
+    final       0.001817
+CSV,128,pi,2,20,1,6.529816e+01,1.638768e-06,1.757838e-05,1.757838e-05,0.021446,0.012116,0.001263,0.000084,0.000405,0.000445,0.001237,0.000673,0.000386,0.002132,0.000956,0.000000,0.000000,0.001817
+
+program-level times, s: MPI_Init=0.062731  CUDA_ctx_init=0.108926  MPI_Finalize=0.008980
+Exit status: 0
+Finish: Sun Dec 13 23:03:46 MSK 2026
+wall_time_sec 0.485
+
+=================================
+N=256 L=1 K=20 P=2 GPU=2 REP=1
+Start: Sun Dec 13 23:03:46 MSK 2026
+=================================
+MPI+CUDA wave3d, variant 6. processes=2, GPUs per node=2
+CSV_HEADER,N,L,P,K,overlap,sum_err,avg_err,max_err_all,max_err_last,total,init,shell,inner,pack,d2h,mpi,h2d,unpack,err_kernel,err_host,file_d2h,file_write,final
+
+[N=256, L=1, P=2 (1x1x2), K=20, overlap=1, cuda_aware=0, save=0]
+  h=3.921569e-03  tau=1.811295e-03
+  error: sum|e|=3.364148e+01  avg|e|=1.055362e-07  max|e|(all steps)=1.141793e-06  max|e|(last)=1.141793e-06
+  time, s (max over ranks):
+    total       0.030449
+    init        0.003133
+    shell       0.001577
+    inner       0.004572
+    pack        0.000443
+    d2h         0.000784
+    mpi         0.005969
+    h2d         0.001489
+    unpack      0.000476
+    err_kernel  0.013568
+    err_host    0.000852
+    file_d2h    0.000000
+    file_write  0.000000
+    final       0.002303
+CSV,256,1,2,20,1,3.364148e+01,1.055362e-07,1.141793e-06,1.141793e-06,0.030449,0.003133,0.001577,0.004572,0.000443,0.000784,0.005969,0.001489,0.000476,0.013568,0.000852,0.000000,0.000000,0.002303
+
+program-level times, s: MPI_Init=0.062826  CUDA_ctx_init=0.107521  MPI_Finalize=0.008542
+Exit status: 0
+Finish: Sun Dec 13 23:03:46 MSK 2026
+wall_time_sec 0.485
+
+=================================
+N=256 L=1 K=20 P=2 GPU=2 REP=2
+Start: Sun Dec 13 23:03:46 MSK 2026
+=================================
+MPI+CUDA wave3d, variant 6. processes=2, GPUs per node=2
+CSV_HEADER,N,L,P,K,overlap,sum_err,avg_err,max_err_all,max_err_last,total,init,shell,inner,pack,d2h,mpi,h2d,unpack,err_kernel,err_host,file_d2h,file_write,final
+
+[N=256, L=1, P=2 (1x1x2), K=20, overlap=1, cuda_aware=0, save=0]
+  h=3.921569e-03  tau=1.811295e-03
+  error: sum|e|=3.364148e+01  avg|e|=1.055362e-07  max|e|(all steps)=1.141793e-06  max|e|(last)=1.141793e-06
+  time, s (max over ranks):
+    total       0.032593
+    init        0.003938
+    shell       0.001660
+    inner       0.003544
+    pack        0.000524
+    d2h         0.000848
+    mpi         0.005349
+    h2d         0.001655
+    unpack      0.000539
+    err_kernel  0.013649
+    err_host    0.001001
+    file_d2h    0.000000
+    file_write  0.000000
+    final       0.003218
+CSV,256,1,2,20,1,3.364148e+01,1.055362e-07,1.141793e-06,1.141793e-06,0.032593,0.003938,0.001660,0.003544,0.000524,0.000848,0.005349,0.001655,0.000539,0.013649,0.001001,0.000000,0.000000,0.003218
+
+program-level times, s: MPI_Init=0.063730  CUDA_ctx_init=0.109061  MPI_Finalize=0.009135
+Exit status: 0
+Finish: Sun Dec 13 23:03:46 MSK 2026
+wall_time_sec 0.491
+
+=================================
+N=256 L=1 K=20 P=2 GPU=2 REP=3
+Start: Sun Dec 13 23:03:47 MSK 2026
+=================================
+MPI+CUDA wave3d, variant 6. processes=2, GPUs per node=2
+CSV_HEADER,N,L,P,K,overlap,sum_err,avg_err,max_err_all,max_err_last,total,init,shell,inner,pack,d2h,mpi,h2d,unpack,err_kernel,err_host,file_d2h,file_write,final
+
+[N=256, L=1, P=2 (1x1x2), K=20, overlap=1, cuda_aware=0, save=0]
+  h=3.921569e-03  tau=1.811295e-03
+  error: sum|e|=3.364148e+01  avg|e|=1.055362e-07  max|e|(all steps)=1.141793e-06  max|e|(last)=1.141793e-06
+  time, s (max over ranks):
+    total       0.030851
+    init        0.003403
+    shell       0.001597
+    inner       0.004564
+    pack        0.000440
+    d2h         0.000777
+    mpi         0.005910
+    h2d         0.001494
+    unpack      0.000478
+    err_kernel  0.013569
+    err_host    0.000850
+    file_d2h    0.000000
+    file_write  0.000000
+    final       0.002488
+CSV,256,1,2,20,1,3.364148e+01,1.055362e-07,1.141793e-06,1.141793e-06,0.030851,0.003403,0.001597,0.004564,0.000440,0.000777,0.005910,0.001494,0.000478,0.013569,0.000850,0.000000,0.000000,0.002488
+
+program-level times, s: MPI_Init=0.062922  CUDA_ctx_init=0.108637  MPI_Finalize=0.008518
+Exit status: 0
+Finish: Sun Dec 13 23:03:47 MSK 2026
+wall_time_sec 0.485
+
+=================================
+N=256 L=pi K=20 P=2 GPU=2 REP=1
+Start: Sun Dec 13 23:03:47 MSK 2026
+=================================
+MPI+CUDA wave3d, variant 6. processes=2, GPUs per node=2
+CSV_HEADER,N,L,P,K,overlap,sum_err,avg_err,max_err_all,max_err_last,total,init,shell,inner,pack,d2h,mpi,h2d,unpack,err_kernel,err_host,file_d2h,file_write,final
+
+[N=256, L=pi, P=2 (1x1x2), K=20, overlap=1, cuda_aware=0, save=0]
+  h=1.231997e-02  tau=5.690351e-03
+  error: sum|e|=3.364148e+01  avg|e|=1.055362e-07  max|e|(all steps)=1.141793e-06  max|e|(last)=1.141793e-06
+  time, s (max over ranks):
+    total       0.030792
+    init        0.003388
+    shell       0.001567
+    inner       0.004564
+    pack        0.000440
+    d2h         0.000779
+    mpi         0.005904
+    h2d         0.001492
+    unpack      0.000483
+    err_kernel  0.013633
+    err_host    0.000846
+    file_d2h    0.000000
+    file_write  0.000000
+    final       0.002339
+CSV,256,pi,2,20,1,3.364148e+01,1.055362e-07,1.141793e-06,1.141793e-06,0.030792,0.003388,0.001567,0.004564,0.000440,0.000779,0.005904,0.001492,0.000483,0.013633,0.000846,0.000000,0.000000,0.002339
+
+program-level times, s: MPI_Init=0.063667  CUDA_ctx_init=0.134454  MPI_Finalize=0.008343
+Exit status: 0
+Finish: Sun Dec 13 23:03:48 MSK 2026
+wall_time_sec 0.508
+
+=================================
+N=256 L=pi K=20 P=2 GPU=2 REP=2
+Start: Sun Dec 13 23:03:48 MSK 2026
+=================================
+MPI+CUDA wave3d, variant 6. processes=2, GPUs per node=2
+CSV_HEADER,N,L,P,K,overlap,sum_err,avg_err,max_err_all,max_err_last,total,init,shell,inner,pack,d2h,mpi,h2d,unpack,err_kernel,err_host,file_d2h,file_write,final
+
+[N=256, L=pi, P=2 (1x1x2), K=20, overlap=1, cuda_aware=0, save=0]
+  h=1.231997e-02  tau=5.690351e-03
+  error: sum|e|=3.364148e+01  avg|e|=1.055362e-07  max|e|(all steps)=1.141793e-06  max|e|(last)=1.141793e-06
+  time, s (max over ranks):
+    total       0.030819
+    init        0.003429
+    shell       0.001581
+    inner       0.004584
+    pack        0.000443
+    d2h         0.000786
+    mpi         0.005915
+    h2d         0.001483
+    unpack      0.000472
+    err_kernel  0.013568
+    err_host    0.000859
+    file_d2h    0.000000
+    file_write  0.000000
+    final       0.002427
+CSV,256,pi,2,20,1,3.364148e+01,1.055362e-07,1.141793e-06,1.141793e-06,0.030819,0.003429,0.001581,0.004584,0.000443,0.000786,0.005915,0.001483,0.000472,0.013568,0.000859,0.000000,0.000000,0.002427
+
+program-level times, s: MPI_Init=0.067622  CUDA_ctx_init=0.112568  MPI_Finalize=0.008422
+Exit status: 0
+Finish: Sun Dec 13 23:03:48 MSK 2026
+wall_time_sec 0.496
+
+=================================
+N=256 L=pi K=20 P=2 GPU=2 REP=3
+Start: Sun Dec 13 23:03:48 MSK 2026
+=================================
+MPI+CUDA wave3d, variant 6. processes=2, GPUs per node=2
+CSV_HEADER,N,L,P,K,overlap,sum_err,avg_err,max_err_all,max_err_last,total,init,shell,inner,pack,d2h,mpi,h2d,unpack,err_kernel,err_host,file_d2h,file_write,final
+
+[N=256, L=pi, P=2 (1x1x2), K=20, overlap=1, cuda_aware=0, save=0]
+  h=1.231997e-02  tau=5.690351e-03
+  error: sum|e|=3.364148e+01  avg|e|=1.055362e-07  max|e|(all steps)=1.141793e-06  max|e|(last)=1.141793e-06
+  time, s (max over ranks):
+    total       0.030522
+    init        0.003100
+    shell       0.001578
+    inner       0.004558
+    pack        0.000446
+    d2h         0.000780
+    mpi         0.005331
+    h2d         0.001494
+    unpack      0.000475
+    err_kernel  0.013576
+    err_host    0.000854
+    file_d2h    0.000000
+    file_write  0.000000
+    final       0.002443
+CSV,256,pi,2,20,1,3.364148e+01,1.055362e-07,1.141793e-06,1.141793e-06,0.030522,0.003100,0.001578,0.004558,0.000446,0.000780,0.005331,0.001494,0.000475,0.013576,0.000854,0.000000,0.000000,0.002443
+
+program-level times, s: MPI_Init=0.063144  CUDA_ctx_init=0.107638  MPI_Finalize=0.007941
+Exit status: 0
+Finish: Sun Dec 13 23:03:49 MSK 2026
+wall_time_sec 0.482
+
+=================================
+N=512 L=1 K=20 P=2 GPU=2 REP=1
+Start: Sun Dec 13 23:03:49 MSK 2026
+=================================
+MPI+CUDA wave3d, variant 6. processes=2, GPUs per node=2
+CSV_HEADER,N,L,P,K,overlap,sum_err,avg_err,max_err_all,max_err_last,total,init,shell,inner,pack,d2h,mpi,h2d,unpack,err_kernel,err_host,file_d2h,file_write,final
+
+[N=512, L=1, P=2 (1x1x2), K=20, overlap=1, cuda_aware=0, save=0]
+  h=1.956947e-03  tau=9.038752e-04
+  error: sum|e|=1.692843e+01  avg|e|=6.638244e-09  max|e|(all steps)=7.174984e-08  max|e|(last)=7.174984e-08
+  time, s (max over ranks):
+    total       0.212952
+    init        0.014001
+    shell       0.003079
+    inner       0.066626
+    pack        0.000581
+    d2h         0.002382
+    mpi         0.012646
+    h2d         0.005241
+    unpack      0.000665
+    err_kernel  0.105591
+    err_host    0.000901
+    file_d2h    0.000000
+    file_write  0.000000
+    final       0.008597
+CSV,512,1,2,20,1,1.692843e+01,6.638244e-09,7.174984e-08,7.174984e-08,0.212952,0.014001,0.003079,0.066626,0.000581,0.002382,0.012646,0.005241,0.000665,0.105591,0.000901,0.000000,0.000000,0.008597
+
+program-level times, s: MPI_Init=0.063074  CUDA_ctx_init=0.131434  MPI_Finalize=0.008395
+Exit status: 0
+Finish: Sun Dec 13 23:03:49 MSK 2026
+wall_time_sec 0.692
+
+=================================
+N=512 L=1 K=20 P=2 GPU=2 REP=2
+Start: Sun Dec 13 23:03:49 MSK 2026
+=================================
+MPI+CUDA wave3d, variant 6. processes=2, GPUs per node=2
+CSV_HEADER,N,L,P,K,overlap,sum_err,avg_err,max_err_all,max_err_last,total,init,shell,inner,pack,d2h,mpi,h2d,unpack,err_kernel,err_host,file_d2h,file_write,final
+
+[N=512, L=1, P=2 (1x1x2), K=20, overlap=1, cuda_aware=0, save=0]
+  h=1.956947e-03  tau=9.038752e-04
+  error: sum|e|=1.692843e+01  avg|e|=6.638244e-09  max|e|(all steps)=7.174984e-08  max|e|(last)=7.174984e-08
+  time, s (max over ranks):
+    total       0.202493
+    init        0.011991
+    shell       0.003042
+    inner       0.068222
+    pack        0.000557
+    d2h         0.002400
+    mpi         0.017250
+    h2d         0.005104
+    unpack      0.000561
+    err_kernel  0.097794
+    err_host    0.000857
+    file_d2h    0.000000
+    file_write  0.000000
+    final       0.009441
+CSV,512,1,2,20,1,1.692843e+01,6.638244e-09,7.174984e-08,7.174984e-08,0.202493,0.011991,0.003042,0.068222,0.000557,0.002400,0.017250,0.005104,0.000561,0.097794,0.000857,0.000000,0.000000,0.009441
+
+program-level times, s: MPI_Init=0.064136  CUDA_ctx_init=0.134058  MPI_Finalize=0.008031
+Exit status: 0
+Finish: Sun Dec 13 23:03:50 MSK 2026
+wall_time_sec 0.685
+
+=================================
+N=512 L=1 K=20 P=2 GPU=2 REP=3
+Start: Sun Dec 13 23:03:50 MSK 2026
+=================================
+MPI+CUDA wave3d, variant 6. processes=2, GPUs per node=2
+CSV_HEADER,N,L,P,K,overlap,sum_err,avg_err,max_err_all,max_err_last,total,init,shell,inner,pack,d2h,mpi,h2d,unpack,err_kernel,err_host,file_d2h,file_write,final
+
+[N=512, L=1, P=2 (1x1x2), K=20, overlap=1, cuda_aware=0, save=0]
+  h=1.956947e-03  tau=9.038752e-04
+  error: sum|e|=1.692843e+01  avg|e|=6.638244e-09  max|e|(all steps)=7.174984e-08  max|e|(last)=7.174984e-08
+  time, s (max over ranks):
+    total       0.203373
+    init        0.012019
+    shell       0.003051
+    inner       0.068445
+    pack        0.000561
+    d2h         0.002334
+    mpi         0.023620
+    h2d         0.005109
+    unpack      0.000561
+    err_kernel  0.098632
+    err_host    0.000869
+    file_d2h    0.000000
+    file_write  0.000000
+    final       0.010129
+CSV,512,1,2,20,1,1.692843e+01,6.638244e-09,7.174984e-08,7.174984e-08,0.203373,0.012019,0.003051,0.068445,0.000561,0.002334,0.023620,0.005109,0.000561,0.098632,0.000869,0.000000,0.000000,0.010129
+
+program-level times, s: MPI_Init=0.062802  CUDA_ctx_init=0.133148  MPI_Finalize=0.008016
+Exit status: 0
+Finish: Sun Dec 13 23:03:51 MSK 2026
+wall_time_sec 0.684
+
+=================================
+N=512 L=pi K=20 P=2 GPU=2 REP=1
+Start: Sun Dec 13 23:03:51 MSK 2026
+=================================
+MPI+CUDA wave3d, variant 6. processes=2, GPUs per node=2
+CSV_HEADER,N,L,P,K,overlap,sum_err,avg_err,max_err_all,max_err_last,total,init,shell,inner,pack,d2h,mpi,h2d,unpack,err_kernel,err_host,file_d2h,file_write,final
+
+[N=512, L=pi, P=2 (1x1x2), K=20, overlap=1, cuda_aware=0, save=0]
+  h=6.147931e-03  tau=2.839608e-03
+  error: sum|e|=1.692843e+01  avg|e|=6.638244e-09  max|e|(all steps)=7.174984e-08  max|e|(last)=7.174984e-08
+  time, s (max over ranks):
+    total       0.203637
+    init        0.011949
+    shell       0.003024
+    inner       0.068454
+    pack        0.000558
+    d2h         0.002331
+    mpi         0.027583
+    h2d         0.005117
+    unpack      0.000563
+    err_kernel  0.099046
+    err_host    0.000853
+    file_d2h    0.000000
+    file_write  0.000000
+    final       0.010041
+CSV,512,pi,2,20,1,1.692843e+01,6.638244e-09,7.174984e-08,7.174984e-08,0.203637,0.011949,0.003024,0.068454,0.000558,0.002331,0.027583,0.005117,0.000563,0.099046,0.000853,0.000000,0.000000,0.010041
+
+program-level times, s: MPI_Init=0.062722  CUDA_ctx_init=0.108805  MPI_Finalize=0.007722
+Exit status: 0
+Finish: Sun Dec 13 23:03:51 MSK 2026
+wall_time_sec 0.658
+
+=================================
+N=512 L=pi K=20 P=2 GPU=2 REP=2
+Start: Sun Dec 13 23:03:51 MSK 2026
+=================================
+MPI+CUDA wave3d, variant 6. processes=2, GPUs per node=2
+CSV_HEADER,N,L,P,K,overlap,sum_err,avg_err,max_err_all,max_err_last,total,init,shell,inner,pack,d2h,mpi,h2d,unpack,err_kernel,err_host,file_d2h,file_write,final
+
+[N=512, L=pi, P=2 (1x1x2), K=20, overlap=1, cuda_aware=0, save=0]
+  h=6.147931e-03  tau=2.839608e-03
+  error: sum|e|=1.692843e+01  avg|e|=6.638244e-09  max|e|(all steps)=7.174984e-08  max|e|(last)=7.174984e-08
+  time, s (max over ranks):
+    total       0.203351
+    init        0.012037
+    shell       0.003028
+    inner       0.068424
+    pack        0.000553
+    d2h         0.002334
+    mpi         0.042149
+    h2d         0.005108
+    unpack      0.000578
+    err_kernel  0.098613
+    err_host    0.000858
+    file_d2h    0.000000
+    file_write  0.000000
+    final       0.010962
+CSV,512,pi,2,20,1,1.692843e+01,6.638244e-09,7.174984e-08,7.174984e-08,0.203351,0.012037,0.003028,0.068424,0.000553,0.002334,0.042149,0.005108,0.000578,0.098613,0.000858,0.000000,0.000000,0.010962
+
+program-level times, s: MPI_Init=0.063146  CUDA_ctx_init=0.129691  MPI_Finalize=0.008762
+Exit status: 0
+Finish: Sun Dec 13 23:03:52 MSK 2026
+wall_time_sec 0.680
+
+=================================
+N=512 L=pi K=20 P=2 GPU=2 REP=3
+Start: Sun Dec 13 23:03:52 MSK 2026
+=================================
+MPI+CUDA wave3d, variant 6. processes=2, GPUs per node=2
+CSV_HEADER,N,L,P,K,overlap,sum_err,avg_err,max_err_all,max_err_last,total,init,shell,inner,pack,d2h,mpi,h2d,unpack,err_kernel,err_host,file_d2h,file_write,final
+
+[N=512, L=pi, P=2 (1x1x2), K=20, overlap=1, cuda_aware=0, save=0]
+  h=6.147931e-03  tau=2.839608e-03
+  error: sum|e|=1.692843e+01  avg|e|=6.638244e-09  max|e|(all steps)=7.174984e-08  max|e|(last)=7.174984e-08
+  time, s (max over ranks):
+    total       0.203571
+    init        0.012296
+    shell       0.003059
+    inner       0.068314
+    pack        0.000558
+    d2h         0.002356
+    mpi         0.031815
+    h2d         0.005123
+    unpack      0.000574
+    err_kernel  0.098620
+    err_host    0.000850
+    file_d2h    0.000000
+    file_write  0.000000
+    final       0.010917
+CSV,512,pi,2,20,1,1.692843e+01,6.638244e-09,7.174984e-08,7.174984e-08,0.203571,0.012296,0.003059,0.068314,0.000558,0.002356,0.031815,0.005123,0.000574,0.098620,0.000850,0.000000,0.000000,0.010917
+
+program-level times, s: MPI_Init=0.063012  CUDA_ctx_init=0.135982  MPI_Finalize=0.007521
+Exit status: 0
+Finish: Sun Dec 13 23:03:53 MSK 2026
+wall_time_sec 0.687
+
+===== ALL EXPERIMENTS FINISHED =====
+Date: Sun Dec 13 23:03:53 MSK 2026
+Summary: /home_edu/edu-cmc-skmodel26-620/edu-cmc-skmodel26-620-06/to_polus/experiments_cuda_2gpu/P2/summary.csv

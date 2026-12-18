@@ -59,7 +59,7 @@ make clean
 make ARCH=sm_60 HOST_COMP=mpicc 
 
 
-- запуск (предворительно папку для результатов)
+- запуск (предворительно создав папку для результатов)
 rm -rf experiments_cuda_*gpu results/*
 sed -i 's/\r$//' *.lsf
 mkdir -p results

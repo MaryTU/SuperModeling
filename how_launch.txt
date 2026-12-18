@@ -1,0 +1,83 @@
+- для параллельной нужен линукс, а я работаю на windows поэтому мучаемся с wsl:
+- проверяем есть ли linux
+wsl -l -v
+- если все установлено запускаем (у меня пароль 1111)
+wsl -d Ubuntu
+
+
+- если ппроблемы с сетью тогда:
+sudo nano /etc/resolv.conf
+    заменили
+        nameserver 172.25.224.1
+    на 
+        nameserver 8.8.8.8
+        nameserver 1.1.1.1
+ping -c 4 google.com
+    если пингуется то все стало норм
+
+
+- перед компиляцией локально загружаем все нужное для cuda
+sudo apt update
+sudo apt install -y build-essential wget gcc-11 g++-11 openmpi-bin libopenmpi-dev
+sudo apt install cuda-compiler-11-8 cuda-libraries-dev-11-8
+
+echo 'export PATH=/usr/local/cuda-11.8/bin:$PATH' >> ~/.bashrc
+source ~/.bashrc
+
+which nvcc
+
+
+- и наконец компиляция
+export OMPI_CC=gcc-11
+make clean
+make ARCH=sm_60 HOST_COMP=mpicc            или ARCH=sm_35
+
+
+
+- запуск
+mpirun -np 1 ./wave3d_mpi_cuda --N=32 --L=1 --K=5
+
+- для сохранения результатов
+mpirun -np 4 ./wave3d_mpi_cuda --N=128 --L=1 --K=100 --save
+
+
+
+-------------------------------------------------------------
+
+-загружаем на polus
+.\putty_connect\pscp.exe -P 22 -i .\putty_connect\Usova620privateKeySSH.ppk -r .\to_polus edu-cmc-skmodel26-620-06@polus.hpc.cs.msu.ru: 
+
+-Подключиться
+.\putty_connect\plink.exe -P 22 -i .\putty_connect\Usova620privateKeySSH.ppk edu-cmc-skmodel26-620-06@polus.hpc.cs.msu.ru
+
+
+-компиляция
+module load SpectrumMPI
+export OMPI_CC=gcc
+mpicc --version 
+make clean
+make ARCH=sm_60 HOST_COMP=mpicc 
+
+
+- запуск (предворительно папку для результатов)
+rm -rf experiments_cuda_*gpu results/*
+sed -i 's/\r$//' *.lsf
+mkdir -p results
+bsub < cuda1mpi.lsf
+bsub < cuda2mpi.lsf
+bsub < cuda4mpi.lsf
+bsub < cuda8mpi.lsf
+bsub < cuda_moreN1GPU.lsf
+bsub < cuda_moreN2GPU.lsf
+
+
+- просмотр очереди и тд
+bjobs
+bjobs -a
+bjobs -u all     
+- убить все задачи
+bkill 0
+
+
+- скачиваем файлы
+.\putty_connect\pscp.exe -P 22 -i .\putty_connect\Usova620privateKeySSH.ppk -r "edu-cmc-skmodel26-620-06@polus.hpc.cs.msu.ru:to_polus/*" .\out_polus

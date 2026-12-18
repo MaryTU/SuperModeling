@@ -1,0 +1,77 @@
+- для параллельной нужен линукс, а я работаю на windows поэтому мучаемся с wsl:
+- если все установлено запускаем (у меня пароль 1111)
+wsl -d Ubuntu
+
+- если ппроблемы с сетью тогда:
+sudo nano /etc/resolv.conf
+    заменили
+        nameserver 172.25.224.1
+    на 
+        nameserver 8.8.8.8
+        nameserver 1.1.1.1
+ping -c 4 google.com
+    если пингуется то все стало норм
+
+------------------------------------------------------------------------------
+Consistent code
+- внутри кода задается N, L, K, условия сохранения файла
+- компиляция 
+g++ -O3 consist_and_openmp.cpp sub/consistent.cpp sub/openmp.cpp -o openMP -fopenmp 
+- запуск
+./openMP
+
+
+------------------------------------------------------------------------------
+MPI
+- Компиляция
+mpicxx -O3 justMPI.cpp -o o_MPI
+- Запуск на 4 потоках
+mpiexec -n 4 o_MPI
+
+
+------------------------------------------------------------------------------
+MPI+openMP
+- Компиляция
+mpicxx -O3 -std=c++11 -fopenmp mpi_omp.cpp -o omp_mpi
+- Запуск на 8 потоках
+OMP_NUM_THREADS=2 
+mpiexec -np 4 ./omp_mpi --N=128 --L=1 --K=100 --save
+- Или если не для сохранения запускать как:
+mpiexec -np 4 ./omp_mpi --N=128,256,512 --L=1,pi --K=20
+
+
+
+------------------------------------------------------------------------------
+Работа с кластером "Скворец"
+------------------------------------------------------------------------------
+- загрузка файлов на кластер
+.\putty_connect\pscp.exe -P 2200 -i .\putty_connect\Usova620privateKeySSH.ppk -r .\consist_and_openmp.cpp .\consist.cpp .\justMPI.cpp .\mpi_omp.cpp .\run_consist_openMP.sh .\run_mpi_2nodes.sh .\run_mpi_openmp.sh .\sub edu-cmc-skmodel26-620-06@starling.alpha-net.ru:
+
+- Подключение к кластеру
+.\putty_connect\plink.exe -P 2200 -i .\putty_connect\Usova620privateKeySSH.ppk edu-cmc-skmodel26-620-06@starling.alpha-net.ru
+
+- загружаем то что нам говорят загрузить
+module load mpi/mpich/4.3.0
+
+- просмотр очереди
+squeue
+- просмотр ресурсов
+sinfo
+
+- компилируем
+g++ -O3 consist_and_openmp.cpp sub/consistent.cpp sub/openmp.cpp -o openMP -fopenmp 
+g++ -O3 consist.cpp sub/consistent.cpp sub/openmp.cpp -o consist -fopenmp 
+mpicxx -O3 justMPI.cpp -o o_MPI
+mpicxx -O3 -std=c++11 -fopenmp mpi_omp.cpp -o omp_mpi
+
+- запуск скрипта
+sbatch run_consist_openMP.sh
+sbatch run_mpi_2nodes.sh
+sbatch run_mpi_openmp.sh
+
+- скачиваем файлы
+.\putty_connect\pscp.exe -P 2200 -i .\putty_connect\Usova620privateKeySSH.ppk "edu-cmc-skmodel26-620-06@starling.alpha-net.ru:logs/*.txt" .\output_starlink
+.\putty_connect\pscp.exe -P 2200 -i .\putty_connect\Usova620privateKeySSH.ppk "edu-cmc-skmodel26-620-06@starling.alpha-net.ru:*.out" .\output_starlink
+
+-чистем место на класторе
+rm -rf *
